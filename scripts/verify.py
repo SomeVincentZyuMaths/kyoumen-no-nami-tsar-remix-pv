@@ -76,13 +76,19 @@ def edition_checks(edition):
 
 if __name__=='__main__':
     arg=argparse.ArgumentParser(description=__doc__);arg.add_argument('--file',type=Path)
-    arg.add_argument('--edition',choices=('v1','v2','v3','v3.1','v3.2','v3.3','v3.3b'),default='v1');arg.add_argument('--design-only',action='store_true',help='check poses and typesetting without encoded media')
+    arg.add_argument('--edition',choices=('v1','v2','v3','v3.1','v3.2','v3.3','v3.3b','v3.4'),default='v1');arg.add_argument('--design-only',action='store_true',help='check poses and typesetting without encoded media')
     targets=arg.add_mutually_exclusive_group();targets.add_argument('--previews',action='store_true',help='check this edition’s proof reels instead of the feature')
     targets.add_argument('--compare-previews',action='store_true',help='also match the master against the edition’s proofs, frame for frame')
     arg.add_argument('--proof-sheet',type=Path,help='V3.1: optional contact sheet from the decoded proof MP4s')
     arg.add_argument('--quick',action='store_true',help='skip full video decode; still verify sync and five sampled shots')
     arg.add_argument('--fps',type=int,choices=(30,60),default=FPS)
     args=arg.parse_args()
+    if args.edition=='v3.4':
+        from v34 import preview
+        if not args.previews or args.fps!=60 or args.design_only or args.proof_sheet or args.compare_previews:
+            arg.error('V3.4: use --previews --fps 60')
+        p=args.file or ROOT/'pv'/'v3.4'/'样片'/preview.NAME
+        print(json.dumps(preview.verify(p,probe,pcm,sync,not args.quick),indent=2));raise SystemExit(0)
     if args.fps==60:
         if args.edition!='v3.3b' or args.previews or args.compare_previews or args.design_only or args.proof_sheet:
             arg.error('--fps 60 checks the complete V3.3b 1080p60 feature')

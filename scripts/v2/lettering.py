@@ -108,14 +108,20 @@ class LettersV2(TypeAtlas):
         if voiced:
             self.stamp(voiced,x,y,current);self.stamp(translated,x,y,current)
 
+    def footer(self,t,shot,total,sub,ink,a):
+        self.rule(99,971,42,1.5,ink,a);self.text('T S A R    /    Y U R i K A','caps',17,154,961,sub,1.3,a=a)
+        for i in range(6):self.rule(1744+i*14,968-(4 if i==shot.chapter else 0),2,12,sub,a*(1 if i==shot.chapter else .5))
+
+    def credit_row(self,i,key,val,x,sub,fg,op):
+        self.text(key,'cn',27,x,520+i*52,sub,1.1,a=op);self.text(val,'jp',33,x+self.credit_column,514+i*52,fg,1.1,550,a=op)
+
     def draw(self,t,shot,total):
         day=BRIGHT[shot.palette];fg=rgb('142d39' if day else 'eff3ec');sub=rgb('435b63' if day else 'b5c6c8');ink=rgb('086369' if day else 'ffdf88');current=rgb('005760' if day else 'ffe99a')
         self.ctx.enable(gl.BLEND);self.ctx.blend_func=gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA
         hx,hy=self.header_shift
         a=ease(.18,1.4,t)*(1-ease(total-1.65,total-.15,t));self.place(self.mark,97+hx,68+hy,fg,.83*a,width=43,height=37)
         self.text('REFRACTION STUDIES  /  '+self.imprint,'caps',19,158+hx,75+hy,sub,3.0,a=a);self.text('   /   '.join(CHAPTERS[shot.chapter][:2]),'caps',18,self.chapter_edge(shot),76+hy,sub,2.3,a=a,align='right')
-        self.rule(99,971,42,1.5,ink,a);self.text('T S A R    /    Y U R i K A','caps',17,154,961,sub,1.3,a=a)
-        for i in range(6):self.rule(1744+i*14,968-(4 if i==shot.chapter else 0),2,12,sub,a*(1 if i==shot.chapter else .5))
+        self.footer(t,shot,total,sub,ink,a)
         row,j=self.timeline.at(t)
         if row:
             # A line may start a few frames *before* a hard cut. Use this shot's negative space,
@@ -135,8 +141,7 @@ class LettersV2(TypeAtlas):
             self.rule(x,332,56,2,ink,op);self.text('01   /   MUSIC' if music else '02   /   ANIMATION','caps',23,x+75,316,ink,3.2,a=op)
             self.text('鏡面の波' if music else '宝石の国','jp',94,x-4,373,fg,5,590,a=op)
             lines=[('原曲演唱','YURiKA'),('原曲作词・作曲・编曲','照井順政'),('本版 Remix／混音','TSAR')] if music else [('TV 动画','宝石之国'),('漫画原作','市川春子'),('动画制作','オレンジ（Orange）')]
-            for i,(key,val) in enumerate(lines):
-                self.text(key,'cn',27,x,520+i*52,sub,1.1,a=op);self.text(val,'jp',33,x+self.credit_column,514+i*52,fg,1.1,550,a=op)
+            for i,(key,val) in enumerate(lines):self.credit_row(i,key,val,x,sub,fg,op)
             if not music:self.text('© 2017 市川春子・講談社／「宝石の国」製作委員会','jp',22,x,704,sub,.6,a=op)
         else:
             for st,en,label,latin in ((90.5,95.85,'劈開','CLEAVAGE'),(172.1,176.45,'静水','STILL WATER'),(238.,243.4,'分光','DISPERSION')):

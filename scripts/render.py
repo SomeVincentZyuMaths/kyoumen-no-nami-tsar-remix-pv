@@ -30,6 +30,7 @@ from v32 import previews as proofs32
 from v33 import previews as proof33, spectrum as sky33
 from v33b import wave as sky33b
 from v33b.lettering import LettersV33b
+from v34.lettering import LettersV34
 
 HERE=Path(__file__).resolve().parent
 TMP=Path(os.environ.get('TSAR_PV_TMP',r'D:\temp\codex\tsar-gem-pv-518090801'))
@@ -78,8 +79,8 @@ def shader(name,world=False,v3=False):
 
 class Film:
     def __init__(self,w,h,edition='v1'):
-        self.edition=edition;self.v31=edition=='v3.1';self.v32=edition=='v3.2';self.v33=edition in ('v3.3','v3.3b');self.scored=self.v31 or self.v32 or self.v33
-        self.sky=sky33b if edition=='v3.3b' else sky33
+        self.edition=edition;self.v31=edition=='v3.1';self.v32=edition=='v3.2';self.v33=edition in ('v3.3','v3.3b','v3.4');self.scored=self.v31 or self.v32 or self.v33
+        self.sky=sky33 if edition=='v3.3' else sky33b
         self.show_cores=True;self.show_beats=True;world=edition!='v1';v3=edition=='v3' or self.scored
         self.w,self.h=w,h;self.sound=Sound(with_rhythm=self.scored,spectrum_analysis=self.sky.envelopes if self.v33 else None);self.ctx=c=gl.create_standalone_context(require=330)
         if self.v31:self.rhythm=Rhythm(self.sound);self.style=reels.MASTER_STYLE
@@ -91,7 +92,7 @@ class Film:
         finish=FINISH.replace('#version 330','#version 330\n#define EDITION_V31',1) if self.scored else FINISH
         self.sea=flat(shader('v2/sea.frag' if world else 'v1/sea.frag',world));self.copy=flat(COPY);self.glow=flat(GLOW);self.finish=flat(finish);self.pack=flat(YUV)
         if self.v33:
-            self.disc=flat(read('v33b/disc.frag' if edition=='v3.3b' else 'v33/disc.frag'));self.disc[0]['src'].value=0;self.show_spectrum=True
+            self.disc=flat(read('v33/disc.frag' if edition=='v3.3' else 'v33b/disc.frag'));self.disc[0]['src'].value=0;self.show_spectrum=True
         def target(size,depth=False):
             tex=c.texture(size,4);tex.filter=(gl.LINEAR,gl.LINEAR);tex.repeat_x=tex.repeat_y=False
             return tex,c.framebuffer([tex],c.depth_renderbuffer(size) if depth else None)
@@ -109,7 +110,7 @@ class Film:
             vao=c.vertex_array(self.gem,[(vb,'3f 3f 3f 3f 3f f','point','normal','center','bary','mask','face'),
                                           (ib,'4f 4f 4f /i','place','angles','dims')]);padded=np.zeros((112,4),'f4');padded[:len(planes)]=planes
             self.mesh[kind]=vao,ib,padded.tobytes(),len(planes)
-        self.letters={'v1':Lettering,'v2':LettersV2,'v3':LettersV3,'v3.1':LettersV31,'v3.2':LettersV32,'v3.3':LettersV32,'v3.3b':LettersV33b}[edition](c);self.finish[0]['blur'].value=1;self.pack[0]['w'].value=w;self.pack[0]['h'].value=h
+        self.letters={'v1':Lettering,'v2':LettersV2,'v3':LettersV3,'v3.1':LettersV31,'v3.2':LettersV32,'v3.3':LettersV32,'v3.3b':LettersV33b,'v3.4':LettersV34}[edition](c);self.finish[0]['blur'].value=1;self.pack[0]['w'].value=w;self.pack[0]['h'].value=h
         self.finish[0]['px'].value=(1/w,1/h);self.glow[0]['stepUV'].value=(2/w,2/h)
     def stones(self,groups):
         for kind,inst in groups.items():
@@ -243,12 +244,21 @@ def encode_frames(film,output,clock,track,choice,label,fps=FPS):
 
 if __name__=='__main__':
     a=argparse.ArgumentParser(description=__doc__);a.add_argument('--size',default='1920x1080');a.add_argument('--start',type=float,default=0.)
-    a.add_argument('--edition',choices=('v1','v2','v3','v3.1','v3.2','v3.3','v3.3b'),default='v1',help='default v1; only the original V3.3 is preview-only')
+    a.add_argument('--edition',choices=('v1','v2','v3','v3.1','v3.2','v3.3','v3.3b','v3.4'),default='v1',help='V3.3 and V3.4 currently offer previews only')
     a.add_argument('--end',type=float);a.add_argument('--output',type=Path);a.add_argument('--codec',choices=['auto','nvenc','x264'],default='auto')
     mode=a.add_mutually_exclusive_group();mode.add_argument('--still',type=float);mode.add_argument('--contact',action='store_true');mode.add_argument('--previews',action='store_true',help='render edition-specific 1080p sound proofs, not a feature');a.add_argument('--overwrite',action='store_true')
     mode.add_argument('--cover',action='store_true',help='render the V3.3b publication jacket, not a film frame')
     a.add_argument('--fps',type=int,choices=(30,60),default=FPS,help='output frame rate; 60 is a native V3.3b 1080p video delivery')
     args=a.parse_args();w,h=map(int,args.size.lower().split('x'))
+    if args.edition=='v3.4':
+        from v34 import preview
+        if not args.previews or args.fps!=60 or (w,h)!=(1920,1080) or args.start or args.end is not None or args.output:
+            a.error('V3.4: use --previews --fps 60 for the 24-second native 1080p proof')
+        out=ROOT/'pv'/'v3.4'/'样片'/preview.NAME
+        if out.exists() and not args.overwrite:a.error(f'Already exists: {out}; use --overwrite to replace')
+        out.parent.mkdir(exist_ok=True,parents=True)
+        encode_frames(Film(w,h,args.edition),out,preview.CLOCK,preview.track(),args.codec,preview.NAME,preview.RATE)
+        raise SystemExit(0)
     if args.fps!=FPS and (args.edition!='v3.3b' or args.contact or args.still is not None or args.cover or args.previews or (w,h)!=(1920,1080)):
         a.error('--fps 60 is for V3.3b 1920x1080 video only')
     if w%8 or h%4 or w*9!=h*16: a.error('use 16:9 with width divisible by 8 and height divisible by 4')
