@@ -2,6 +2,10 @@
 
 **V3.4 本地完整正片：`pv/v3.4/鏡面の波 (TSAR Remix) - 折光体 - V3.4 1080p60.mp4`**（原生 1080p60，04:28.900）。两张署名卡按字形居中对齐；底部进度线按全曲推进，长竖杠标换色，短竖杠标同色换宝石造型或阵列。与 V3.3b 共用同一歌词时间轴和两份 SRT。
 
+[![在哔哩哔哩观看《鏡面の波》（TSAR Remix）正片](docs/assets/watch-on-bilibili.svg)](https://www.bilibili.com/video/BV17MkrzTE9N)
+
+[![B 站实播截图：01:03，青色宝石倒映在水面上，右侧是日文、罗马音和中文歌词，底部是分镜时间尺。](docs/assets/v3.4-bilibili-playback.png)](https://www.bilibili.com/video/BV17MkrzTE9N)
+
 为《宝石之国》OP 的 TSAR Remix 做的歌词 PV。**V3.3b 完整正片：`pv/v3.3b/鏡面の波 (TSAR Remix) - 折光体.mp4`**（1920 × 1080，30 fps，4:28.900，双声道）。天空圆盘两侧的宽柱随本曲起伏；人声段让位给放大的三轨歌词，第一段 Drop（**01:47–02:03**）和片尾宝石空环（**04:01**）重新展开。日文随唱变色并带短下划线，罗马音和中文只变色。见[正片时码、验片与复现](docs/V3.3b正片.md)。
 
 **下载：** [V3.4 Release（1080p60 正片、封面、字幕和歌词）](https://github.com/SomeVincentZyuMaths/kyoumen-no-nami-tsar-remix-pv/releases/tag/v3.4) · [旧版 V3.3b Release（1080p30）](https://github.com/SomeVincentZyuMaths/kyoumen-no-nami-tsar-remix-pv/releases/tag/v3.3b) · [纯中文 SRT](lyric/srt/518090801.zh-Hans.srt) · [日文＋罗马音 SRT](lyric/srt/518090801.ja-romaji.srt)。MP4 和封面只作为 Release 附件备份；歌词及生成脚本另有 Git 跟踪。
