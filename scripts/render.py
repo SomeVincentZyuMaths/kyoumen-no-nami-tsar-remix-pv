@@ -185,35 +185,38 @@ def contact(film,path):
         sheet.paste(img,(x,y)); d.text((x,y+220),f'{int(t)//60:02}:{t%60:04.1f}   /   {scene.upper()}',font=f,fill='#c7dad7')
     sheet.save(path,quality=91,subsampling=0)
 
-def choose_codec(request):
+def choose_codec(request,fps=FPS):
     if request=='auto':
         r=sp.run(['ffmpeg','-hide_banner','-v','error','-f','lavfi','-i','color=s=640x360:r=30','-frames:v','1',
                   '-c:v','h264_nvenc','-f','null','-'],stdout=sp.DEVNULL,stderr=sp.DEVNULL)
         request='nvenc' if r.returncode==0 else 'x264'
-    if request=='nvenc': return ['-c:v','h264_nvenc','-preset','p5','-tune','hq','-rc','vbr','-cq','20','-b:v','8M',
-                                '-maxrate','13M','-bufsize','26M','-spatial_aq','1','-aq-strength','7','-bf','3']
+    rate,peak,buf=('11M','17M','34M') if fps==60 else ('8M','13M','26M')
+    if request=='nvenc': return ['-c:v','h264_nvenc','-preset','p5','-tune','hq','-rc','vbr','-cq','20','-b:v',rate,
+                                '-maxrate',peak,'-bufsize',buf,'-spatial_aq','1','-aq-strength','7','-bf','3']
     return ['-c:v','libx264','-preset','veryfast','-crf','17']
 
-def encode(film,output,start,end,choice):
-    start_i=max(0,round(start*FPS));end_i=min(math.ceil(film.sound.duration*FPS),math.ceil(end*FPS-1e-7));frames=end_i-start_i
+def encode(film,output,start,end,choice,fps=FPS):
+    total=math.ceil(film.sound.duration*fps)
+    start_i=max(0,round(start*fps));end_i=min(total,math.ceil(end*fps-1e-7));frames=end_i-start_i
     if frames<1:raise ValueError('empty clip')
-    audio_duration=min(film.sound.duration,end_i/FPS)-start_i/FPS
+    audio_duration=min(film.sound.duration,end_i/fps)-start_i/fps
     # The full scored editions use the continuous recording, including its natural ending. Never use
     # the comparison reels' silence, edge fades or second source seek in the feature.
-    whole=film.scored and start_i==0 and end_i==math.ceil(film.sound.duration*FPS)
-    trim=[] if whole else ['-ss',f'{start_i/FPS:.7f}','-t',f'{audio_duration:.7f}']
+    whole=film.scored and start_i==0 and end_i==total
+    trim=[] if whole else ['-ss',f'{start_i/fps:.7f}','-t',f'{audio_duration:.7f}']
     track=[*trim,'-i',str(AUDIO),'-map','0:v:0','-map','1:a:0']
-    encode_frames(film,output,range(start_i,end_i),track,choice,f'{start_i/FPS:.3f} … {end_i/FPS:.3f}')
+    encode_frames(film,output,range(start_i,end_i),track,choice,f'{start_i/fps:.3f} … {end_i/fps:.3f}',fps)
 
-def encode_frames(film,output,clock,track,choice,label):
+def encode_frames(film,output,clock,track,choice,label,fps=FPS):
     frames=len(clock)
-    w,h=film.w,film.h; codec=choose_codec(choice)
+    w,h=film.w,film.h; codec=choose_codec(choice,fps)
+    film.sound.subframes=fps>FPS  # The authored shot/beat clock remains at 30; sample new poses at n/60.
     print(f'{frames} frames | encoder: {codec[1]} | {label}',flush=True)
     TMP.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='encode-',dir=TMP) as scratch:
         partial=Path(scratch)/'finished.mp4'
         cmd=['ffmpeg','-nostdin','-hide_banner','-loglevel','error','-y','-f','rawvideo','-pixel_format','yuv420p','-video_size',f'{w}x{h}',
-             '-framerate',str(FPS),'-color_range','tv','-colorspace','bt709','-i','pipe:0',*track,*codec,'-g',str(FPS*2),
+             '-framerate',str(fps),'-color_range','tv','-colorspace','bt709','-i','pipe:0',*track,*codec,'-g',str(fps*2),
              '-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv','-c:a','aac','-b:a','320k',
              '-map_metadata','-1','-metadata','title='+TITLE,'-metadata','artist=TSAR / YURiKA',
              *(['-metadata',f'comment=折光体 {film.edition} | three-track karaoke'] if film.edition!='v1' else []),'-movflags','+faststart',str(partial)]
@@ -223,7 +226,7 @@ def encode_frames(film,output,clock,track,choice,label):
             for j,n in enumerate(clock):
                 if len(pending)==len(ring):proc.stdin.write(pending.popleft().read())
                 if n is None:film.intercut()
-                else:film.frame(n/FPS)
+                else:film.frame(n/fps)
                 pbo=ring[j%len(ring)];film.to_pbo(pbo);pending.append(pbo)
                 if j and j%600==0: print(f'{j:5d}/{frames}   {j/(time.monotonic()-start_wall):.1f} fps',flush=True)
             while pending:proc.stdin.write(pending.popleft().read())
@@ -244,7 +247,10 @@ if __name__=='__main__':
     a.add_argument('--end',type=float);a.add_argument('--output',type=Path);a.add_argument('--codec',choices=['auto','nvenc','x264'],default='auto')
     mode=a.add_mutually_exclusive_group();mode.add_argument('--still',type=float);mode.add_argument('--contact',action='store_true');mode.add_argument('--previews',action='store_true',help='render edition-specific 1080p sound proofs, not a feature');a.add_argument('--overwrite',action='store_true')
     mode.add_argument('--cover',action='store_true',help='render the V3.3b publication jacket, not a film frame')
+    a.add_argument('--fps',type=int,choices=(30,60),default=FPS,help='output frame rate; 60 is a native V3.3b 1080p video delivery')
     args=a.parse_args();w,h=map(int,args.size.lower().split('x'))
+    if args.fps!=FPS and (args.edition!='v3.3b' or args.contact or args.still is not None or args.cover or args.previews or (w,h)!=(1920,1080)):
+        a.error('--fps 60 is for V3.3b 1920x1080 video only')
     if w%8 or h%4 or w*9!=h*16: a.error('use 16:9 with width divisible by 8 and height divisible by 4')
     folder=ROOT/'pv'/args.edition
     if args.cover:
@@ -275,9 +281,10 @@ if __name__=='__main__':
         raise SystemExit(0)
     if args.edition in ('v3.1','v3.2','v3.3b') and not (args.output or args.contact or args.still is not None):
         if args.start or args.end is not None or (w,h)!=(1920,1080):a.error('use --output for a partial or resized video')
-    out=args.output or folder/(('分镜一览.jpg' if args.contact else '封面.jpg') if args.contact or args.still is not None else TITLE+'.mp4')
+    suffix=' - 1080p60.mp4' if args.fps==60 else '.mp4'
+    out=args.output or folder/(('分镜一览.jpg' if args.contact else '封面.jpg') if args.contact or args.still is not None else TITLE+suffix)
     if out.exists() and not args.overwrite:a.error(f'Already exists: {out}; use --overwrite to replace')
     out.parent.mkdir(exist_ok=True,parents=True); film=Film(w,h,args.edition)
     if args.contact:contact(film,out)
     elif args.still is not None:film.image(args.still).save(out,quality=95,subsampling=0)
-    else:encode(film,out,args.start,args.end if args.end is not None else film.sound.duration,args.codec)
+    else:encode(film,out,args.start,args.end if args.end is not None else film.sound.duration,args.codec,args.fps)

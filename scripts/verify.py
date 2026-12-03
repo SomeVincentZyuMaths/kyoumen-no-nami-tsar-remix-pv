@@ -81,7 +81,14 @@ if __name__=='__main__':
     targets.add_argument('--compare-previews',action='store_true',help='also match the master against the edition’s proofs, frame for frame')
     arg.add_argument('--proof-sheet',type=Path,help='V3.1: optional contact sheet from the decoded proof MP4s')
     arg.add_argument('--quick',action='store_true',help='skip full video decode; still verify sync and five sampled shots')
+    arg.add_argument('--fps',type=int,choices=(30,60),default=FPS)
     args=arg.parse_args()
+    if args.fps==60:
+        if args.edition!='v3.3b' or args.previews or args.compare_previews or args.design_only or args.proof_sheet:
+            arg.error('--fps 60 checks the complete V3.3b 1080p60 feature')
+        from v33b.hfr import verify
+        path=args.file or ROOT/'pv'/'v3.3b'/(TITLE+' - 1080p60.mp4')
+        print(json.dumps(verify(path,probe,pcm,not args.quick),ensure_ascii=False,indent=2));raise SystemExit(0)
     if args.edition=='v3.3' or (args.edition=='v3.3b' and args.previews):
         if not args.previews or args.design_only or args.file or args.proof_sheet:arg.error('the sky proof uses its fixed sample file: use --previews alone')
         if args.edition=='v3.3b':from v33b.checks import verify as verify_preview

@@ -117,6 +117,9 @@ uv run --no-project --python 3.12 scripts/verify.py --edition v3.3 --previews
 # V3.3b：连续播放原录音的完整正片，不依赖任一旧视频或样片。
 uv run --no-project --python 3.12 scripts/render.py --edition v3.3b
 uv run --no-project --python 3.12 scripts/verify.py --edition v3.3b
+# B 站换源用：原生 1080p60，另存为同目录带「 - 1080p60.mp4」后缀的正片；旧版和字幕不变。
+uv run --no-project --python 3.12 scripts/render.py --edition v3.3b --fps 60
+uv run --no-project --python 3.12 scripts/verify.py --edition v3.3b --fps 60
 # 新版投稿封面是独立构图，不是 --still 截帧，也不修改正片。
 uv run --no-project --python 3.12 scripts/render.py --edition v3.3b --cover
 

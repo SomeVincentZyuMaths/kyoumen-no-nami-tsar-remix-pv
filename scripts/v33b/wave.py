@@ -3,7 +3,7 @@ from functools import lru_cache
 
 import numpy as np
 
-from shared.score import FPS, ease
+from shared.score import ease
 from v31.edit import cut_at
 from v33.spectrum import envelopes as source_envelopes
 
@@ -68,8 +68,7 @@ def text_box(letters,t,shot):
 
 
 def paint(program,sound,letters,t,shot,pic,palette,bright,size):
-    n=max(0,min(len(sound.sky_bands)-1,round(t*FPS)))
-    program['bands'].write(sound.sky_bands[n].tobytes());program['res'].value=size
+    program['bands'].write(sound.sample_rows(sound.sky_bands,t).tobytes());program['res'].value=size
     program['centre'].value=(pic.focus[0]*.65,pic.horizon+.61);program['horizon'].value=pic.horizon
     program['zoom'].value=pic.zoom;program['motion'].value=dynamics(t)
     program['textBox'].value=text_box(letters,t,shot)

@@ -16,6 +16,7 @@ def ease(a,b,x):
     u=sat((x-a)/(b-a)); return u*u*(3.-2.*u)
 
 class Sound:
+    subframes=False  # Only high-frame-rate deliveries interpolate the measured feature envelopes.
     def __init__(self,with_rhythm=False,*,spectrum_analysis=None):
         import numpy as np
         self.duration=float(sp.check_output(['ffprobe','-v','error','-show_entries','format=duration',
@@ -47,7 +48,12 @@ class Sound:
         self.raw_attack=attack
         # Expose unclipped mix measurements only to edits that need to rank real drum attacks.
         if with_rhythm:self.rhythm_source=(np.concatenate(levels),band(32,160),delta)
-    def at(self,t): return self.values[min(len(self.values)-1,max(0,round(t*FPS)))]
+    def sample_rows(self,rows,t):
+        if not self.subframes:return rows[min(len(rows)-1,max(0,round(t*FPS)))]
+        pos=min(len(rows)-1,max(0.,round(t*FPS,8))); i=int(pos); f=pos-i
+        return rows[i] if not f else rows[i]+(rows[i+1]-rows[i])*f
+
+    def at(self,t): return self.sample_rows(self.values,t)
 
 # [start, end) hard cuts are intentional. Each shot has a different lens / silhouette.
 # palette: abyss, dawn paper, cobalt, carmine, dusk, pearl, afterglow; text placement is paired with the lens.

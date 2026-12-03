@@ -19,14 +19,14 @@ from .scene import picture
 
 SIZE=(1920,1080)
 
-def check_clock(path,stream,count):
-    ticks=Fraction(1,FPS)/Fraction(stream['time_base']);require(ticks.denominator==1,'non-integral edit clock')
+def check_clock(path,stream,count,fps=FPS):
+    ticks=Fraction(1,fps)/Fraction(stream['time_base']);require(ticks.denominator==1,'non-integral edit clock')
     packets=json.loads(sp.check_output(['ffprobe','-v','error','-select_streams','v:0','-show_packets','-show_entries','packet=pts,duration','-of','json',str(path)]))['packets']
     require(sorted(int(p['pts']) for p in packets)==list(range(0,count*int(ticks),int(ticks))) and all(int(p['duration'])==ticks for p in packets),'gapped, duplicated or retimed picture')
     return count
 
-def decoded(path,n):
-    raw=sp.check_output(['ffmpeg','-nostdin','-v','error','-xerror','-ss',f'{max(0,(n-.12)/FPS):.8f}',
+def decoded(path,n,fps=FPS):
+    raw=sp.check_output(['ffmpeg','-nostdin','-v','error','-xerror','-ss',f'{max(0,(n-.12)/fps):.8f}',
                          '-i',str(path),'-map','0:v:0','-frames:v','1','-pix_fmt','rgb24','-f','rawvideo','pipe:1'])
     return np.frombuffer(raw,'u1').reshape(1080,1920,3)
 
