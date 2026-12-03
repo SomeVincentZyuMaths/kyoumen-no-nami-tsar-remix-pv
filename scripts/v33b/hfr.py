@@ -14,7 +14,7 @@ def luma(image):
     return np.asarray(image.convert('L').reduce(2),dtype='f4')
 
 
-def verify(path,probe,pcm,decode):
+def verify(path,probe,pcm,decode,edition='v3.3b'):
     from render import Film
     streams=probe(path)['streams']
     v,a=(next(s for s in streams if s['codec_type']==kind) for kind in ('video','audio'))
@@ -25,7 +25,7 @@ def verify(path,probe,pcm,decode):
     assert all(float(s['start_time'])==0 for s in (a,v))
     assert abs(float(a['duration'])-float(v['duration']))<1/60
     audio=continuous_audio(pcm(AUDIO,8000),pcm(path,8000),8000)
-    film=Film(1920,1080,'v3.3b');film.sound.subframes=True
+    film=Film(1920,1080,edition);film.sound.subframes=True
     probes={}
     for base in (15,3230,3326,3621,4320,7314):
         n=base*2+1

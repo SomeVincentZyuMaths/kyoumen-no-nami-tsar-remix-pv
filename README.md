@@ -1,5 +1,7 @@
 # 鏡面の波 (TSAR Remix) · 折光体
 
+**V3.4 本地完整正片：`pv/v3.4/鏡面の波 (TSAR Remix) - 折光体 - V3.4 1080p60.mp4`**（原生 1080p60，04:28.900）。两张署名卡按字形居中对齐；底部进度线按全曲推进，长竖杠标换色，短竖杠标同色换宝石造型或阵列。与 V3.3b 共用同一歌词时间轴和两份 SRT。
+
 为《宝石之国》OP 的 TSAR Remix 做的歌词 PV。**V3.3b 完整正片：`pv/v3.3b/鏡面の波 (TSAR Remix) - 折光体.mp4`**（1920 × 1080，30 fps，4:28.900，双声道）。天空圆盘两侧的宽柱随本曲起伏；人声段让位给放大的三轨歌词，第一段 Drop（**01:47–02:03**）和片尾宝石空环（**04:01**）重新展开。日文随唱变色并带短下划线，罗马音和中文只变色。见[正片时码、验片与复现](docs/V3.3b正片.md)。
 
 **下载：** [V3.3b Release（正片 MP4＋投稿封面 JPG）](https://github.com/SomeVincentZyuMaths/kyoumen-no-nami-tsar-remix-pv/releases/tag/v3.3b) · [纯中文 SRT](lyric/srt/518090801.zh-Hans.srt) · [日文＋罗马音 SRT](lyric/srt/518090801.ja-romaji.srt)。MP4 和封面作为 Release 附件备份，不写入 Git 历史。
@@ -109,6 +111,10 @@ uv run --no-project --python 3.12 scripts/逐字歌词bygpt/build.py --check
 # 两个独立的行级 SRT。使用正片同一条毫秒时间轴；生成和校验均不需要音视频或网络。
 uv run --no-project --python 3.12 scripts/export_srt.py
 uv run --no-project --python 3.12 scripts/export_srt.py --check
+
+# V3.4 完整正片：从源码和连续录音生成。已有批准样片时，可追加 --compare-previews 对照全部 1440 帧。
+uv run --no-project --python 3.12 scripts/render.py --edition v3.4 --fps 60
+uv run --no-project --python 3.12 scripts/verify.py --edition v3.4 --fps 60
 
 # V3.4：24 秒 1080p60 样片（原曲 01:39–01:59、02:23–02:27）；署名对齐＋分镜时间尺。
 # 进度线上方：长竖杠＝切换色板，短竖杠＝同色切换宝石造型或阵列；含片头快切，不按章节均分。

@@ -244,20 +244,22 @@ def encode_frames(film,output,clock,track,choice,label,fps=FPS):
 
 if __name__=='__main__':
     a=argparse.ArgumentParser(description=__doc__);a.add_argument('--size',default='1920x1080');a.add_argument('--start',type=float,default=0.)
-    a.add_argument('--edition',choices=('v1','v2','v3','v3.1','v3.2','v3.3','v3.3b','v3.4'),default='v1',help='V3.3 and V3.4 currently offer previews only')
+    a.add_argument('--edition',choices=('v1','v2','v3','v3.1','v3.2','v3.3','v3.3b','v3.4'),default='v1',help='only V3.3 is preview-only')
     a.add_argument('--end',type=float);a.add_argument('--output',type=Path);a.add_argument('--codec',choices=['auto','nvenc','x264'],default='auto')
     mode=a.add_mutually_exclusive_group();mode.add_argument('--still',type=float);mode.add_argument('--contact',action='store_true');mode.add_argument('--previews',action='store_true',help='render edition-specific 1080p sound proofs, not a feature');a.add_argument('--overwrite',action='store_true')
     mode.add_argument('--cover',action='store_true',help='render the V3.3b publication jacket, not a film frame')
-    a.add_argument('--fps',type=int,choices=(30,60),default=FPS,help='output frame rate; 60 is a native V3.3b 1080p video delivery')
+    a.add_argument('--fps',type=int,choices=(30,60),default=FPS,help='output frame rate; use 60 for V3.4')
     args=a.parse_args();w,h=map(int,args.size.lower().split('x'))
     if args.edition=='v3.4':
-        from v34 import preview
-        if not args.previews or args.fps!=60 or (w,h)!=(1920,1080) or args.start or args.end is not None or args.output:
-            a.error('V3.4: use --previews --fps 60 for the 24-second native 1080p proof')
-        out=ROOT/'pv'/'v3.4'/'样片'/preview.NAME
+        from v34 import MASTER, preview
+        if args.fps!=60 or (w,h)!=(1920,1080) or args.start or args.end is not None or args.cover or args.contact or args.still is not None or (args.previews and args.output):
+            a.error('V3.4: use --fps 60 for the full 1080p film; add --previews for the approved proof')
+        out=MASTER.parent/'样片'/preview.NAME if args.previews else (args.output or MASTER)
         if out.exists() and not args.overwrite:a.error(f'Already exists: {out}; use --overwrite to replace')
         out.parent.mkdir(exist_ok=True,parents=True)
-        encode_frames(Film(w,h,args.edition),out,preview.CLOCK,preview.track(),args.codec,preview.NAME,preview.RATE)
+        film=Film(w,h,args.edition)
+        if args.previews:encode_frames(film,out,preview.CLOCK,preview.track(),args.codec,preview.NAME,preview.RATE)
+        else:encode(film,out,0,film.sound.duration,args.codec,args.fps)
         raise SystemExit(0)
     if args.fps!=FPS and (args.edition!='v3.3b' or args.contact or args.still is not None or args.cover or args.previews or (w,h)!=(1920,1080)):
         a.error('--fps 60 is for V3.3b 1920x1080 video only')

@@ -80,22 +80,22 @@ def edition_frames(path, _read_frame):
             'karaoke':ink_samples(film,path,None,0), 'encoded_sung_track_probes':sung_lines(film,path)}
 
 
-def compare_previews(master):
+def compare_previews(master,*,proof=None,spans=SPANS,fps=FPS):
     """SSIM on every native 1080p frame in the two approved spans, in the proof's order."""
-    proof = ROOT/'pv'/'v3.3b'/'样片'/NAME
+    if proof is None:proof = ROOT/'pv'/'v3.3b'/'样片'/NAME
     result = []
     offset = 0
-    for span in SPANS:
+    for span in spans:
         count = len(span)
         graph = (f'[0:v]trim=end_frame={count},setpts=PTS-STARTPTS[m];'
                  f'[1:v]trim=end_frame={count},setpts=PTS-STARTPTS[p];'
                  '[m][p]ssim=stats_file=-:shortest=1[out]')
-        output = sp.check_output(['ffmpeg','-nostdin','-v','error','-xerror','-ss',str(span.start/FPS),
-                                  '-i',str(master),'-ss',str(offset/FPS),'-i',str(proof),'-filter_complex',graph,
+        output = sp.check_output(['ffmpeg','-nostdin','-v','error','-xerror','-ss',str(span.start/fps),
+                                  '-i',str(master),'-ss',str(offset/fps),'-i',str(proof),'-filter_complex',graph,
                                   '-map','[out]','-an','-f','null','-'],text=True)
         ss = [float(s) for s in re.findall(r'\bAll:([\d.]+)',output)]
         assert len(ss)==count and min(ss)>.97 and np.mean(ss)>.99, (span,'approved image changed',len(ss),min(ss,default=0))
-        result.append(dict(master_start_s=span.start/FPS, proof_start_s=offset/FPS, frames=count,
+        result.append(dict(master_start_s=span.start/fps, proof_start_s=offset/fps, frames=count,
                            min_ssim=round(min(ss),6), mean_ssim=round(float(np.mean(ss)),6)))
         offset += count
     return result

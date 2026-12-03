@@ -84,11 +84,19 @@ if __name__=='__main__':
     arg.add_argument('--fps',type=int,choices=(30,60),default=FPS)
     args=arg.parse_args()
     if args.edition=='v3.4':
-        from v34 import preview
-        if not args.previews or args.fps!=60 or args.design_only or args.proof_sheet or args.compare_previews:
-            arg.error('V3.4: use --previews --fps 60')
-        p=args.file or ROOT/'pv'/'v3.4'/'样片'/preview.NAME
-        print(json.dumps(preview.verify(p,probe,pcm,sync,not args.quick),indent=2));raise SystemExit(0)
+        from v34 import MASTER, preview
+        if args.fps!=60 or args.design_only or args.proof_sheet:
+            arg.error('V3.4 requires --fps 60; add --previews or --compare-previews as needed')
+        proof=MASTER.parent/'样片'/preview.NAME
+        if args.previews:report=preview.verify(args.file or proof,probe,pcm,sync,not args.quick)
+        else:
+            from v33b.hfr import verify
+            report=verify(args.file or MASTER,probe,pcm,not args.quick,args.edition)
+            if args.compare_previews:
+                from v33b.feature import compare_previews
+                spans=[range(a*preview.RATE,b*preview.RATE) for a,b in preview.SPANS]
+                report['approved_spans']=compare_previews(args.file or MASTER,proof=proof,spans=spans,fps=preview.RATE)
+        print(json.dumps(report,ensure_ascii=False,indent=2));raise SystemExit(0)
     if args.fps==60:
         if args.edition!='v3.3b' or args.previews or args.compare_previews or args.design_only or args.proof_sheet:
             arg.error('--fps 60 checks the complete V3.3b 1080p60 feature')
