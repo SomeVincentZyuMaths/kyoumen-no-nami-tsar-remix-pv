@@ -1,0 +1,913 @@
+[Script Info]
+Title: 鏡面の波 (TSAR Remix) · 折光体 v3 / colour-only karaoke
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Roma,Bahnschrift,40,&H00C8C6B5,&H00C8C6B5,&H0021130A,&H80000000,0,0,0,0,100,100,1,0,1,2.2,0,2,36,36,215,1
+Style: JA,Noto Serif SC,66,&H00ECF3EF,&H00ECF3EF,&H0021130A,&H80000000,0,0,0,0,100,100,1,0,1,3,0,2,36,36,127,1
+Style: ZH,Noto Serif SC,44,&H00C8C6B5,&H00C8C6B5,&H0021130A,&H80000000,0,0,0,0,100,100,1,0,1,2.4,0,2,36,36,56,1
+Style: RomaDay,Bahnschrift,40,&H00635B43,&H00635B43,&H00DCF3FA,&H80000000,0,0,0,0,100,100,1,0,1,2.2,0,2,36,36,215,1
+Style: JADay,Noto Serif SC,66,&H00392D14,&H00392D14,&H00DCF3FA,&H80000000,0,0,0,0,100,100,1,0,1,3,0,2,36,36,127,1
+Style: ZHDay,Noto Serif SC,44,&H00635B43,&H00635B43,&H00DCF3FA,&H80000000,0,0,0,0,100,100,1,0,1,2.4,0,2,36,36,56,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:12.35,0:00:12.43,Roma,,0,0,0,,{\1c&H9AE9FF&}nemu{\r}ri no te
+Dialogue: 0,0:00:12.35,0:00:12.43,JA,,0,0,0,,{\1c&H9AE9FF&}眠{\r}りの手
+Dialogue: 0,0:00:12.35,0:00:12.43,ZH,,0,0,0,,{\1c&H9AE9FF&}沉眠的{\r}手
+Dialogue: 0,0:00:12.43,0:00:13.53,Roma,,0,0,0,,{\1c&H9AE9FF&}nemu{\r}ri no te
+Dialogue: 0,0:00:12.43,0:00:13.53,JA,,0,0,0,,{\1c&H9AE9FF&}眠{\r}りの手
+Dialogue: 0,0:00:12.43,0:00:13.53,ZH,,0,0,0,,{\1c&H9AE9FF&}沉眠的{\r}手
+Dialogue: 0,0:00:13.53,0:00:13.91,Roma,,0,0,0,,nemu{\1c&H9AE9FF&}ri{\r} no te
+Dialogue: 0,0:00:13.53,0:00:13.91,JA,,0,0,0,,眠{\1c&H9AE9FF&}り{\r}の手
+Dialogue: 0,0:00:13.53,0:00:13.91,ZH,,0,0,0,,{\1c&H9AE9FF&}沉眠的{\r}手
+Dialogue: 0,0:00:13.91,0:00:14.70,Roma,,0,0,0,,nemuri no te
+Dialogue: 0,0:00:13.91,0:00:14.70,JA,,0,0,0,,眠りの手
+Dialogue: 0,0:00:13.91,0:00:14.70,ZH,,0,0,0,,沉眠的手
+Dialogue: 0,0:00:14.70,0:00:14.92,Roma,,0,0,0,,nemuri {\1c&H9AE9FF&}no{\r} te
+Dialogue: 0,0:00:14.70,0:00:14.92,JA,,0,0,0,,眠り{\1c&H9AE9FF&}の{\r}手
+Dialogue: 0,0:00:14.70,0:00:14.92,ZH,,0,0,0,,{\1c&H9AE9FF&}沉眠的{\r}手
+Dialogue: 0,0:00:14.92,0:00:15.27,Roma,,0,0,0,,nemuri no {\1c&H9AE9FF&}te{\r}
+Dialogue: 0,0:00:14.92,0:00:15.27,JA,,0,0,0,,眠りの{\1c&H9AE9FF&}手{\r}
+Dialogue: 0,0:00:14.92,0:00:15.27,ZH,,0,0,0,,沉眠的{\1c&H9AE9FF&}手{\r}
+Dialogue: 0,0:00:16.07,0:00:16.27,Roma,,0,0,0,,{\1c&H9AE9FF&}to{\r}jikomerareteita netsu ga
+Dialogue: 0,0:00:16.07,0:00:16.27,JA,,0,0,0,,{\1c&H9AE9FF&}閉{\r}じ込められていた熱が
+Dialogue: 0,0:00:16.07,0:00:16.27,ZH,,0,0,0,,{\1c&H9AE9FF&}被封存的{\r}热意
+Dialogue: 0,0:00:16.27,0:00:16.79,Roma,,0,0,0,,to{\1c&H9AE9FF&}ji{\r}komerareteita netsu ga
+Dialogue: 0,0:00:16.27,0:00:16.79,JA,,0,0,0,,閉{\1c&H9AE9FF&}じ{\r}込められていた熱が
+Dialogue: 0,0:00:16.27,0:00:16.79,ZH,,0,0,0,,{\1c&H9AE9FF&}被封存的{\r}热意
+Dialogue: 0,0:00:16.79,0:00:17.29,Roma,,0,0,0,,toji{\1c&H9AE9FF&}ko{\r}merareteita netsu ga
+Dialogue: 0,0:00:16.79,0:00:17.29,JA,,0,0,0,,閉じ{\1c&H9AE9FF&}込{\r}められていた熱が
+Dialogue: 0,0:00:16.79,0:00:17.29,ZH,,0,0,0,,{\1c&H9AE9FF&}被封存的{\r}热意
+Dialogue: 0,0:00:17.29,0:00:17.49,Roma,,0,0,0,,tojikomerareteita netsu ga
+Dialogue: 0,0:00:17.29,0:00:17.49,JA,,0,0,0,,閉じ込められていた熱が
+Dialogue: 0,0:00:17.29,0:00:17.49,ZH,,0,0,0,,被封存的热意
+Dialogue: 0,0:00:17.49,0:00:17.68,Roma,,0,0,0,,tojiko{\1c&H9AE9FF&}me{\r}rareteita netsu ga
+Dialogue: 0,0:00:17.49,0:00:17.68,JA,,0,0,0,,閉じ込{\1c&H9AE9FF&}め{\r}られていた熱が
+Dialogue: 0,0:00:17.49,0:00:17.68,ZH,,0,0,0,,{\1c&H9AE9FF&}被封存的{\r}热意
+Dialogue: 0,0:00:17.68,0:00:17.86,Roma,,0,0,0,,tojikome{\1c&H9AE9FF&}ra{\r}reteita netsu ga
+Dialogue: 0,0:00:17.68,0:00:17.86,JA,,0,0,0,,閉じ込め{\1c&H9AE9FF&}ら{\r}れていた熱が
+Dialogue: 0,0:00:17.68,0:00:17.86,ZH,,0,0,0,,{\1c&H9AE9FF&}被封存的{\r}热意
+Dialogue: 0,0:00:17.86,0:00:19.04,Roma,,0,0,0,,tojikomera{\1c&H9AE9FF&}re{\r}teita netsu ga
+Dialogue: 0,0:00:17.86,0:00:19.04,JA,,0,0,0,,閉じ込めら{\1c&H9AE9FF&}れ{\r}ていた熱が
+Dialogue: 0,0:00:17.86,0:00:19.04,ZH,,0,0,0,,{\1c&H9AE9FF&}被封存的{\r}热意
+Dialogue: 0,0:00:19.04,0:00:19.48,Roma,,0,0,0,,tojikomerare{\1c&H9AE9FF&}te{\r}ita netsu ga
+Dialogue: 0,0:00:19.04,0:00:19.48,JA,,0,0,0,,閉じ込められ{\1c&H9AE9FF&}て{\r}いた熱が
+Dialogue: 0,0:00:19.04,0:00:19.48,ZH,,0,0,0,,{\1c&H9AE9FF&}被封存的{\r}热意
+Dialogue: 0,0:00:19.48,0:00:20.30,Roma,,0,0,0,,tojikomerareteita netsu ga
+Dialogue: 0,0:00:19.48,0:00:20.30,JA,,0,0,0,,閉じ込められていた熱が
+Dialogue: 0,0:00:19.48,0:00:20.30,ZH,,0,0,0,,被封存的热意
+Dialogue: 0,0:00:20.30,0:00:20.42,Roma,,0,0,0,,tojikomerarete{\1c&H9AE9FF&}i{\r}ta netsu ga
+Dialogue: 0,0:00:20.30,0:00:20.42,JA,,0,0,0,,閉じ込められて{\1c&H9AE9FF&}い{\r}た熱が
+Dialogue: 0,0:00:20.30,0:00:20.42,ZH,,0,0,0,,{\1c&H9AE9FF&}被封存的{\r}热意
+Dialogue: 0,0:00:20.42,0:00:20.86,Roma,,0,0,0,,tojikomeraretei{\1c&H9AE9FF&}ta{\r} netsu ga
+Dialogue: 0,0:00:20.42,0:00:20.86,JA,,0,0,0,,閉じ込められてい{\1c&H9AE9FF&}た{\r}熱が
+Dialogue: 0,0:00:20.42,0:00:20.86,ZH,,0,0,0,,{\1c&H9AE9FF&}被封存的{\r}热意
+Dialogue: 0,0:00:20.86,0:00:21.61,Roma,,0,0,0,,tojikomerareteita netsu ga
+Dialogue: 0,0:00:20.86,0:00:21.61,JA,,0,0,0,,閉じ込められていた熱が
+Dialogue: 0,0:00:20.86,0:00:21.61,ZH,,0,0,0,,被封存的热意
+Dialogue: 0,0:00:21.61,0:00:22.29,Roma,,0,0,0,,tojikomerareteita {\1c&H9AE9FF&}netsu{\r} ga
+Dialogue: 0,0:00:21.61,0:00:22.29,JA,,0,0,0,,閉じ込められていた{\1c&H9AE9FF&}熱{\r}が
+Dialogue: 0,0:00:21.61,0:00:22.29,ZH,,0,0,0,,被封存的{\1c&H9AE9FF&}热意{\r}
+Dialogue: 0,0:00:22.29,0:00:22.83,Roma,,0,0,0,,tojikomerareteita netsu {\1c&H9AE9FF&}ga{\r}
+Dialogue: 0,0:00:22.29,0:00:22.83,JA,,0,0,0,,閉じ込められていた熱{\1c&H9AE9FF&}が{\r}
+Dialogue: 0,0:00:22.29,0:00:22.83,ZH,,0,0,0,,被封存的{\1c&H9AE9FF&}热意{\r}
+Dialogue: 0,0:00:23.34,0:00:24.51,Roma,,0,0,0,,{\1c&H9AE9FF&}mizu{\r}giwa ni
+Dialogue: 0,0:00:23.34,0:00:24.51,JA,,0,0,0,,{\1c&H9AE9FF&}水{\r}際に
+Dialogue: 0,0:00:23.34,0:00:24.51,ZH,,0,0,0,,在{\1c&H9AE9FF&}水边{\r}
+Dialogue: 0,0:00:24.51,0:00:25.91,Roma,,0,0,0,,mizu{\1c&H9AE9FF&}giwa{\r} ni
+Dialogue: 0,0:00:24.51,0:00:25.91,JA,,0,0,0,,水{\1c&H9AE9FF&}際{\r}に
+Dialogue: 0,0:00:24.51,0:00:25.91,ZH,,0,0,0,,在{\1c&H9AE9FF&}水边{\r}
+Dialogue: 0,0:00:25.91,0:00:26.33,Roma,,0,0,0,,mizugiwa {\1c&H9AE9FF&}ni{\r}
+Dialogue: 0,0:00:25.91,0:00:26.33,JA,,0,0,0,,水際{\1c&H9AE9FF&}に{\r}
+Dialogue: 0,0:00:25.91,0:00:26.33,ZH,,0,0,0,,{\1c&H9AE9FF&}在{\r}水边
+Dialogue: 0,0:00:27.07,0:00:27.87,Roma,,0,0,0,,{\1c&H9AE9FF&}tadayo{\r}tta sono iro
+Dialogue: 0,0:00:27.07,0:00:27.87,JA,,0,0,0,,{\1c&H9AE9FF&}漂{\r}ったその色
+Dialogue: 0,0:00:27.07,0:00:27.87,ZH,,0,0,0,,{\1c&H9AE9FF&}漂浮着的{\r}那一抹颜色
+Dialogue: 0,0:00:27.87,0:00:28.28,Roma,,0,0,0,,tadayo{\1c&H9AE9FF&}t{\r}ta sono iro
+Dialogue: 0,0:00:27.87,0:00:28.28,JA,,0,0,0,,漂{\1c&H9AE9FF&}っ{\r}たその色
+Dialogue: 0,0:00:27.87,0:00:28.28,ZH,,0,0,0,,{\1c&H9AE9FF&}漂浮着的{\r}那一抹颜色
+Dialogue: 0,0:00:28.28,0:00:28.61,Roma,,0,0,0,,tadayotta sono iro
+Dialogue: 0,0:00:28.28,0:00:28.61,JA,,0,0,0,,漂ったその色
+Dialogue: 0,0:00:28.28,0:00:28.61,ZH,,0,0,0,,漂浮着的那一抹颜色
+Dialogue: 0,0:00:28.61,0:00:29.17,Roma,,0,0,0,,tadayot{\1c&H9AE9FF&}ta{\r} sono iro
+Dialogue: 0,0:00:28.61,0:00:29.17,JA,,0,0,0,,漂っ{\1c&H9AE9FF&}た{\r}その色
+Dialogue: 0,0:00:28.61,0:00:29.17,ZH,,0,0,0,,{\1c&H9AE9FF&}漂浮着的{\r}那一抹颜色
+Dialogue: 0,0:00:29.17,0:00:29.77,Roma,,0,0,0,,tadayotta sono iro
+Dialogue: 0,0:00:29.17,0:00:29.77,JA,,0,0,0,,漂ったその色
+Dialogue: 0,0:00:29.17,0:00:29.77,ZH,,0,0,0,,漂浮着的那一抹颜色
+Dialogue: 0,0:00:29.77,0:00:29.99,Roma,,0,0,0,,tadayotta {\1c&H9AE9FF&}so{\r}no iro
+Dialogue: 0,0:00:29.77,0:00:29.99,JA,,0,0,0,,漂った{\1c&H9AE9FF&}そ{\r}の色
+Dialogue: 0,0:00:29.77,0:00:29.99,ZH,,0,0,0,,漂浮着的{\1c&H9AE9FF&}那一抹{\r}颜色
+Dialogue: 0,0:00:29.99,0:00:30.54,Roma,,0,0,0,,tadayotta so{\1c&H9AE9FF&}no{\r} iro
+Dialogue: 0,0:00:29.99,0:00:30.54,JA,,0,0,0,,漂ったそ{\1c&H9AE9FF&}の{\r}色
+Dialogue: 0,0:00:29.99,0:00:30.54,ZH,,0,0,0,,漂浮着的{\1c&H9AE9FF&}那一抹{\r}颜色
+Dialogue: 0,0:00:30.54,0:00:31.28,Roma,,0,0,0,,tadayotta sono iro
+Dialogue: 0,0:00:30.54,0:00:31.28,JA,,0,0,0,,漂ったその色
+Dialogue: 0,0:00:30.54,0:00:31.28,ZH,,0,0,0,,漂浮着的那一抹颜色
+Dialogue: 0,0:00:31.28,0:00:31.75,Roma,,0,0,0,,tadayotta sono {\1c&H9AE9FF&}iro{\r}
+Dialogue: 0,0:00:31.28,0:00:31.75,JA,,0,0,0,,漂ったその{\1c&H9AE9FF&}色{\r}
+Dialogue: 0,0:00:31.28,0:00:31.75,ZH,,0,0,0,,漂浮着的那一抹{\1c&H9AE9FF&}颜色{\r}
+Dialogue: 0,0:00:34.41,0:00:35.37,Roma,,0,0,0,,{\1c&H9AE9FF&}i{\r}kisaki o wasurete
+Dialogue: 0,0:00:34.41,0:00:35.37,JA,,0,0,0,,{\1c&H9AE9FF&}行{\r}き先を忘れて
+Dialogue: 0,0:00:34.41,0:00:35.37,ZH,,0,0,0,,忘了{\1c&H9AE9FF&}去向{\r}
+Dialogue: 0,0:00:35.37,0:00:35.60,Roma,,0,0,0,,i{\1c&H9AE9FF&}ki{\r}saki o wasurete
+Dialogue: 0,0:00:35.37,0:00:35.60,JA,,0,0,0,,行{\1c&H9AE9FF&}き{\r}先を忘れて
+Dialogue: 0,0:00:35.37,0:00:35.60,ZH,,0,0,0,,忘了{\1c&H9AE9FF&}去向{\r}
+Dialogue: 0,0:00:35.60,0:00:36.96,Roma,,0,0,0,,iki{\1c&H9AE9FF&}saki{\r} o wasurete
+Dialogue: 0,0:00:35.60,0:00:36.96,JA,,0,0,0,,行き{\1c&H9AE9FF&}先{\r}を忘れて
+Dialogue: 0,0:00:35.60,0:00:36.96,ZH,,0,0,0,,忘了{\1c&H9AE9FF&}去向{\r}
+Dialogue: 0,0:00:36.96,0:00:37.10,Roma,,0,0,0,,ikisaki {\1c&H9AE9FF&}o{\r} wasurete
+Dialogue: 0,0:00:36.96,0:00:37.10,JA,,0,0,0,,行き先{\1c&H9AE9FF&}を{\r}忘れて
+Dialogue: 0,0:00:36.96,0:00:37.10,ZH,,0,0,0,,忘了{\1c&H9AE9FF&}去向{\r}
+Dialogue: 0,0:00:37.10,0:00:37.99,Roma,,0,0,0,,ikisaki o {\1c&H9AE9FF&}wasu{\r}rete
+Dialogue: 0,0:00:37.10,0:00:37.99,JA,,0,0,0,,行き先を{\1c&H9AE9FF&}忘{\r}れて
+Dialogue: 0,0:00:37.10,0:00:37.99,ZH,,0,0,0,,{\1c&H9AE9FF&}忘了{\r}去向
+Dialogue: 0,0:00:37.99,0:00:38.25,Roma,,0,0,0,,ikisaki o wasu{\1c&H9AE9FF&}re{\r}te
+Dialogue: 0,0:00:37.99,0:00:38.25,JA,,0,0,0,,行き先を忘{\1c&H9AE9FF&}れ{\r}て
+Dialogue: 0,0:00:37.99,0:00:38.25,ZH,,0,0,0,,{\1c&H9AE9FF&}忘了{\r}去向
+Dialogue: 0,0:00:38.25,0:00:38.68,Roma,,0,0,0,,ikisaki o wasure{\1c&H9AE9FF&}te{\r}
+Dialogue: 0,0:00:38.25,0:00:38.68,JA,,0,0,0,,行き先を忘れ{\1c&H9AE9FF&}て{\r}
+Dialogue: 0,0:00:38.25,0:00:38.68,ZH,,0,0,0,,{\1c&H9AE9FF&}忘了{\r}去向
+Dialogue: 0,0:00:38.68,0:00:39.08,Roma,,0,0,0,,{\1c&H9AE9FF&}hi{\r}bi ni toketa
+Dialogue: 0,0:00:38.68,0:00:39.08,JA,,0,0,0,,{\1c&H9AE9FF&}日{\r}々に溶けた
+Dialogue: 0,0:00:38.68,0:00:39.08,ZH,,0,0,0,,融进{\1c&H9AE9FF&}每一天{\r}
+Dialogue: 0,0:00:39.08,0:00:39.33,Roma,,0,0,0,,hi{\1c&H9AE9FF&}bi{\r} ni toketa
+Dialogue: 0,0:00:39.08,0:00:39.33,JA,,0,0,0,,日{\1c&H9AE9FF&}々{\r}に溶けた
+Dialogue: 0,0:00:39.08,0:00:39.33,ZH,,0,0,0,,融进{\1c&H9AE9FF&}每一天{\r}
+Dialogue: 0,0:00:39.33,0:00:39.61,Roma,,0,0,0,,hibi {\1c&H9AE9FF&}ni{\r} toketa
+Dialogue: 0,0:00:39.33,0:00:39.61,JA,,0,0,0,,日々{\1c&H9AE9FF&}に{\r}溶けた
+Dialogue: 0,0:00:39.33,0:00:39.61,ZH,,0,0,0,,融进{\1c&H9AE9FF&}每一天{\r}
+Dialogue: 0,0:00:39.61,0:00:40.29,Roma,,0,0,0,,hibi ni {\1c&H9AE9FF&}to{\r}keta
+Dialogue: 0,0:00:39.61,0:00:40.29,JA,,0,0,0,,日々に{\1c&H9AE9FF&}溶{\r}けた
+Dialogue: 0,0:00:39.61,0:00:40.29,ZH,,0,0,0,,{\1c&H9AE9FF&}融进{\r}每一天
+Dialogue: 0,0:00:40.29,0:00:40.77,Roma,,0,0,0,,hibi ni toketa
+Dialogue: 0,0:00:40.29,0:00:40.77,JA,,0,0,0,,日々に溶けた
+Dialogue: 0,0:00:40.29,0:00:40.77,ZH,,0,0,0,,融进每一天
+Dialogue: 0,0:00:40.77,0:00:40.97,Roma,,0,0,0,,hibi ni to{\1c&H9AE9FF&}ke{\r}ta
+Dialogue: 0,0:00:40.77,0:00:40.97,JA,,0,0,0,,日々に溶{\1c&H9AE9FF&}け{\r}た
+Dialogue: 0,0:00:40.77,0:00:40.97,ZH,,0,0,0,,{\1c&H9AE9FF&}融进{\r}每一天
+Dialogue: 0,0:00:40.97,0:00:41.85,Roma,,0,0,0,,hibi ni toke{\1c&H9AE9FF&}ta{\r}
+Dialogue: 0,0:00:40.97,0:00:41.85,JA,,0,0,0,,日々に溶け{\1c&H9AE9FF&}た{\r}
+Dialogue: 0,0:00:40.97,0:00:41.85,ZH,,0,0,0,,{\1c&H9AE9FF&}融进{\r}每一天
+Dialogue: 0,0:00:42.16,0:00:42.25,Roma,,0,0,0,,{\1c&H9AE9FF&}mu{\r}suu no tsubu ga
+Dialogue: 0,0:00:42.16,0:00:42.25,JA,,0,0,0,,{\1c&H9AE9FF&}無{\r}数の粒が
+Dialogue: 0,0:00:42.16,0:00:42.25,ZH,,0,0,0,,{\1c&H9AE9FF&}无数{\r}微粒
+Dialogue: 0,0:00:42.25,0:00:42.35,Roma,,0,0,0,,{\1c&H9AE9FF&}mu{\r}suu no tsubu ga
+Dialogue: 0,0:00:42.25,0:00:42.35,JA,,0,0,0,,{\1c&H9AE9FF&}無{\r}数の粒が
+Dialogue: 0,0:00:42.25,0:00:42.35,ZH,,0,0,0,,{\1c&H9AE9FF&}无数{\r}微粒
+Dialogue: 0,0:00:42.35,0:00:43.05,Roma,,0,0,0,,mu{\1c&H9AE9FF&}suu{\r} no tsubu ga
+Dialogue: 0,0:00:42.35,0:00:43.05,JA,,0,0,0,,無{\1c&H9AE9FF&}数{\r}の粒が
+Dialogue: 0,0:00:42.35,0:00:43.05,ZH,,0,0,0,,{\1c&H9AE9FF&}无数{\r}微粒
+Dialogue: 0,0:00:43.05,0:00:43.70,Roma,,0,0,0,,musuu no tsubu ga
+Dialogue: 0,0:00:43.05,0:00:43.70,JA,,0,0,0,,無数の粒が
+Dialogue: 0,0:00:43.05,0:00:43.70,ZH,,0,0,0,,无数微粒
+Dialogue: 0,0:00:43.70,0:00:44.02,Roma,,0,0,0,,musuu {\1c&H9AE9FF&}no{\r} tsubu ga
+Dialogue: 0,0:00:43.70,0:00:44.02,JA,,0,0,0,,無数{\1c&H9AE9FF&}の{\r}粒が
+Dialogue: 0,0:00:43.70,0:00:44.02,ZH,,0,0,0,,{\1c&H9AE9FF&}无数{\r}微粒
+Dialogue: 0,0:00:44.02,0:00:44.73,Roma,,0,0,0,,musuu no {\1c&H9AE9FF&}tsubu{\r} ga
+Dialogue: 0,0:00:44.02,0:00:44.73,JA,,0,0,0,,無数の{\1c&H9AE9FF&}粒{\r}が
+Dialogue: 0,0:00:44.02,0:00:44.73,ZH,,0,0,0,,无数{\1c&H9AE9FF&}微粒{\r}
+Dialogue: 0,0:00:44.73,0:00:45.32,Roma,,0,0,0,,musuu no tsubu {\1c&H9AE9FF&}ga{\r}
+Dialogue: 0,0:00:44.73,0:00:45.32,JA,,0,0,0,,無数の粒{\1c&H9AE9FF&}が{\r}
+Dialogue: 0,0:00:44.73,0:00:45.32,ZH,,0,0,0,,无数{\1c&H9AE9FF&}微粒{\r}
+Dialogue: 0,0:00:45.32,0:00:46.28,Roma,,0,0,0,,{\1c&H9AE9FF&}yo{\r}tsuyu uketomeru utsuwa
+Dialogue: 0,0:00:45.32,0:00:46.28,JA,,0,0,0,,{\1c&H9AE9FF&}夜{\r}露受け止める器
+Dialogue: 0,0:00:45.32,0:00:46.28,ZH,,0,0,0,,承接{\1c&H9AE9FF&}夜露的{\r}器皿
+Dialogue: 0,0:00:46.28,0:00:46.74,Roma,,0,0,0,,yo{\1c&H9AE9FF&}tsuyu{\r} uketomeru utsuwa
+Dialogue: 0,0:00:46.28,0:00:46.74,JA,,0,0,0,,夜{\1c&H9AE9FF&}露{\r}受け止める器
+Dialogue: 0,0:00:46.28,0:00:46.74,ZH,,0,0,0,,承接{\1c&H9AE9FF&}夜露的{\r}器皿
+Dialogue: 0,0:00:46.74,0:00:47.91,Roma,,0,0,0,,yotsuyu {\1c&H9AE9FF&}u{\r}ketomeru utsuwa
+Dialogue: 0,0:00:46.74,0:00:47.91,JA,,0,0,0,,夜露{\1c&H9AE9FF&}受{\r}け止める器
+Dialogue: 0,0:00:46.74,0:00:47.91,ZH,,0,0,0,,{\1c&H9AE9FF&}承接{\r}夜露的器皿
+Dialogue: 0,0:00:47.91,0:00:48.25,Roma,,0,0,0,,yotsuyu u{\1c&H9AE9FF&}ke{\r}tomeru utsuwa
+Dialogue: 0,0:00:47.91,0:00:48.25,JA,,0,0,0,,夜露受{\1c&H9AE9FF&}け{\r}止める器
+Dialogue: 0,0:00:47.91,0:00:48.25,ZH,,0,0,0,,{\1c&H9AE9FF&}承接{\r}夜露的器皿
+Dialogue: 0,0:00:48.25,0:00:48.55,Roma,,0,0,0,,yotsuyu uke{\1c&H9AE9FF&}to{\r}meru utsuwa
+Dialogue: 0,0:00:48.25,0:00:48.55,JA,,0,0,0,,夜露受け{\1c&H9AE9FF&}止{\r}める器
+Dialogue: 0,0:00:48.25,0:00:48.55,ZH,,0,0,0,,{\1c&H9AE9FF&}承接{\r}夜露的器皿
+Dialogue: 0,0:00:48.55,0:00:48.91,Roma,,0,0,0,,yotsuyu uketo{\1c&H9AE9FF&}me{\r}ru utsuwa
+Dialogue: 0,0:00:48.55,0:00:48.91,JA,,0,0,0,,夜露受け止{\1c&H9AE9FF&}め{\r}る器
+Dialogue: 0,0:00:48.55,0:00:48.91,ZH,,0,0,0,,{\1c&H9AE9FF&}承接{\r}夜露的器皿
+Dialogue: 0,0:00:48.91,0:00:49.13,Roma,,0,0,0,,yotsuyu uketome{\1c&H9AE9FF&}ru{\r} utsuwa
+Dialogue: 0,0:00:48.91,0:00:49.13,JA,,0,0,0,,夜露受け止め{\1c&H9AE9FF&}る{\r}器
+Dialogue: 0,0:00:48.91,0:00:49.13,ZH,,0,0,0,,{\1c&H9AE9FF&}承接{\r}夜露的器皿
+Dialogue: 0,0:00:49.13,0:00:50.10,Roma,,0,0,0,,yotsuyu uketomeru {\1c&H9AE9FF&}utsuwa{\r}
+Dialogue: 0,0:00:49.13,0:00:50.10,JA,,0,0,0,,夜露受け止める{\1c&H9AE9FF&}器{\r}
+Dialogue: 0,0:00:49.13,0:00:50.10,ZH,,0,0,0,,承接夜露的{\1c&H9AE9FF&}器皿{\r}
+Dialogue: 0,0:00:50.10,0:00:50.30,Roma,,0,0,0,,{\1c&H9AE9FF&}ka{\r}keta hitokakera sagashiteru
+Dialogue: 0,0:00:50.10,0:00:50.30,JA,,0,0,0,,{\1c&H9AE9FF&}欠{\r}けた一欠片探してる
+Dialogue: 0,0:00:50.10,0:00:50.30,ZH,,0,0,0,,寻找那一小片{\1c&H9AE9FF&}缺落的{\r}碎屑
+Dialogue: 0,0:00:50.30,0:00:50.52,Roma,,0,0,0,,ka{\1c&H9AE9FF&}ke{\r}ta hitokakera sagashiteru
+Dialogue: 0,0:00:50.30,0:00:50.52,JA,,0,0,0,,欠{\1c&H9AE9FF&}け{\r}た一欠片探してる
+Dialogue: 0,0:00:50.30,0:00:50.52,ZH,,0,0,0,,寻找那一小片{\1c&H9AE9FF&}缺落的{\r}碎屑
+Dialogue: 0,0:00:50.52,0:00:51.18,Roma,,0,0,0,,kake{\1c&H9AE9FF&}ta{\r} hitokakera sagashiteru
+Dialogue: 0,0:00:50.52,0:00:51.18,JA,,0,0,0,,欠け{\1c&H9AE9FF&}た{\r}一欠片探してる
+Dialogue: 0,0:00:50.52,0:00:51.18,ZH,,0,0,0,,寻找那一小片{\1c&H9AE9FF&}缺落的{\r}碎屑
+Dialogue: 0,0:00:51.18,0:00:51.52,Roma,,0,0,0,,kaketa hitokakera sagashiteru
+Dialogue: 0,0:00:51.18,0:00:51.52,JA,,0,0,0,,欠けた一欠片探してる
+Dialogue: 0,0:00:51.18,0:00:51.52,ZH,,0,0,0,,寻找那一小片缺落的碎屑
+Dialogue: 0,0:00:51.52,0:00:51.94,Roma,,0,0,0,,kaketa {\1c&H9AE9FF&}hito{\r}kakera sagashiteru
+Dialogue: 0,0:00:51.52,0:00:51.94,JA,,0,0,0,,欠けた{\1c&H9AE9FF&}一{\r}欠片探してる
+Dialogue: 0,0:00:51.52,0:00:51.94,ZH,,0,0,0,,寻找{\1c&H9AE9FF&}那一小片{\r}缺落的{\1c&H9AE9FF&}碎屑{\r}
+Dialogue: 0,0:00:51.94,0:00:52.26,Roma,,0,0,0,,kaketa hito{\1c&H9AE9FF&}ka{\r}kera sagashiteru
+Dialogue: 0,0:00:51.94,0:00:52.26,JA,,0,0,0,,欠けた一{\1c&H9AE9FF&}欠{\r}片探してる
+Dialogue: 0,0:00:51.94,0:00:52.26,ZH,,0,0,0,,寻找{\1c&H9AE9FF&}那一小片{\r}缺落的{\1c&H9AE9FF&}碎屑{\r}
+Dialogue: 0,0:00:52.26,0:00:52.95,Roma,,0,0,0,,kaketa hitoka{\1c&H9AE9FF&}kera{\r} sagashiteru
+Dialogue: 0,0:00:52.26,0:00:52.95,JA,,0,0,0,,欠けた一欠{\1c&H9AE9FF&}片{\r}探してる
+Dialogue: 0,0:00:52.26,0:00:52.95,ZH,,0,0,0,,寻找{\1c&H9AE9FF&}那一小片{\r}缺落的{\1c&H9AE9FF&}碎屑{\r}
+Dialogue: 0,0:00:52.95,0:00:53.82,Roma,,0,0,0,,kaketa hitokakera {\1c&H9AE9FF&}saga{\r}shiteru
+Dialogue: 0,0:00:52.95,0:00:53.82,JA,,0,0,0,,欠けた一欠片{\1c&H9AE9FF&}探{\r}してる
+Dialogue: 0,0:00:52.95,0:00:53.82,ZH,,0,0,0,,{\1c&H9AE9FF&}寻找{\r}那一小片缺落的碎屑
+Dialogue: 0,0:00:53.82,0:00:54.15,Roma,,0,0,0,,kaketa hitokakera saga{\1c&H9AE9FF&}shi{\r}teru
+Dialogue: 0,0:00:53.82,0:00:54.15,JA,,0,0,0,,欠けた一欠片探{\1c&H9AE9FF&}し{\r}てる
+Dialogue: 0,0:00:53.82,0:00:54.15,ZH,,0,0,0,,{\1c&H9AE9FF&}寻找{\r}那一小片缺落的碎屑
+Dialogue: 0,0:00:54.15,0:00:54.55,Roma,,0,0,0,,kaketa hitokakera sagashi{\1c&H9AE9FF&}te{\r}ru
+Dialogue: 0,0:00:54.15,0:00:54.55,JA,,0,0,0,,欠けた一欠片探し{\1c&H9AE9FF&}て{\r}る
+Dialogue: 0,0:00:54.15,0:00:54.55,ZH,,0,0,0,,{\1c&H9AE9FF&}寻找{\r}那一小片缺落的碎屑
+Dialogue: 0,0:00:54.55,0:00:55.18,Roma,,0,0,0,,kaketa hitokakera sagashite{\1c&H9AE9FF&}ru{\r}
+Dialogue: 0,0:00:54.55,0:00:55.18,JA,,0,0,0,,欠けた一欠片探して{\1c&H9AE9FF&}る{\r}
+Dialogue: 0,0:00:54.55,0:00:55.18,ZH,,0,0,0,,{\1c&H9AE9FF&}寻找{\r}那一小片缺落的碎屑
+Dialogue: 0,0:00:55.18,0:00:55.28,Roma,,0,0,0,,{\1c&H9AE9FF&}yuu{\r}dachi ga
+Dialogue: 0,0:00:55.18,0:00:55.28,JA,,0,0,0,,{\1c&H9AE9FF&}夕{\r}立が
+Dialogue: 0,0:00:55.18,0:00:55.28,ZH,,0,0,0,,{\1c&H9AE9FF&}骤雨{\r}
+Dialogue: 0,0:00:55.28,0:00:55.98,RomaDay,,0,0,0,,{\1c&H605700&}yuu{\r}dachi ga
+Dialogue: 0,0:00:55.28,0:00:55.98,JADay,,0,0,0,,{\1c&H605700&}夕{\r}立が
+Dialogue: 0,0:00:55.28,0:00:55.98,ZHDay,,0,0,0,,{\1c&H605700&}骤雨{\r}
+Dialogue: 0,0:00:55.98,0:00:58.87,RomaDay,,0,0,0,,yuu{\1c&H605700&}dachi{\r} ga
+Dialogue: 0,0:00:55.98,0:00:58.87,JADay,,0,0,0,,夕{\1c&H605700&}立{\r}が
+Dialogue: 0,0:00:55.98,0:00:58.87,ZHDay,,0,0,0,,{\1c&H605700&}骤雨{\r}
+Dialogue: 0,0:00:58.87,0:01:00.37,RomaDay,,0,0,0,,yuudachi {\1c&H605700&}ga{\r}
+Dialogue: 0,0:00:58.87,0:01:00.37,JADay,,0,0,0,,夕立{\1c&H605700&}が{\r}
+Dialogue: 0,0:00:58.87,0:01:00.37,ZHDay,,0,0,0,,{\1c&H605700&}骤雨{\r}
+Dialogue: 0,0:01:00.37,0:01:01.05,RomaDay,,0,0,0,,{\1c&H605700&}na{\r}zukerareta sekai o
+Dialogue: 0,0:01:00.37,0:01:01.05,JADay,,0,0,0,,{\1c&H605700&}名{\r}付けられた世界を
+Dialogue: 0,0:01:00.37,0:01:01.05,ZHDay,,0,0,0,,把这个{\1c&H605700&}有了名字的{\r}世界
+Dialogue: 0,0:01:01.05,0:01:01.72,RomaDay,,0,0,0,,na{\1c&H605700&}zu{\r}kerareta sekai o
+Dialogue: 0,0:01:01.05,0:01:01.72,JADay,,0,0,0,,名{\1c&H605700&}付{\r}けられた世界を
+Dialogue: 0,0:01:01.05,0:01:01.72,ZHDay,,0,0,0,,把这个{\1c&H605700&}有了名字的{\r}世界
+Dialogue: 0,0:01:01.72,0:01:02.20,RomaDay,,0,0,0,,nazu{\1c&H605700&}ke{\r}rareta sekai o
+Dialogue: 0,0:01:01.72,0:01:02.20,JADay,,0,0,0,,名付{\1c&H605700&}け{\r}られた世界を
+Dialogue: 0,0:01:01.72,0:01:02.20,ZHDay,,0,0,0,,把这个{\1c&H605700&}有了名字的{\r}世界
+Dialogue: 0,0:01:02.20,0:01:02.35,RomaDay,,0,0,0,,nazuke{\1c&H605700&}ra{\r}reta sekai o
+Dialogue: 0,0:01:02.20,0:01:02.35,JADay,,0,0,0,,名付け{\1c&H605700&}ら{\r}れた世界を
+Dialogue: 0,0:01:02.20,0:01:02.35,ZHDay,,0,0,0,,把这个{\1c&H605700&}有了名字的{\r}世界
+Dialogue: 0,0:01:02.35,0:01:02.42,RomaDay,,0,0,0,,nazukera{\1c&H605700&}re{\r}ta sekai o
+Dialogue: 0,0:01:02.35,0:01:02.42,JADay,,0,0,0,,名付けら{\1c&H605700&}れ{\r}た世界を
+Dialogue: 0,0:01:02.35,0:01:02.42,ZHDay,,0,0,0,,把这个{\1c&H605700&}有了名字的{\r}世界
+Dialogue: 0,0:01:02.42,0:01:02.66,RomaDay,,0,0,0,,nazukerare{\1c&H605700&}ta{\r} sekai o
+Dialogue: 0,0:01:02.42,0:01:02.66,JADay,,0,0,0,,名付けられ{\1c&H605700&}た{\r}世界を
+Dialogue: 0,0:01:02.42,0:01:02.66,ZHDay,,0,0,0,,把这个{\1c&H605700&}有了名字的{\r}世界
+Dialogue: 0,0:01:02.66,0:01:02.88,RomaDay,,0,0,0,,nazukerareta {\1c&H605700&}se{\r}kai o
+Dialogue: 0,0:01:02.66,0:01:02.88,JADay,,0,0,0,,名付けられた{\1c&H605700&}世{\r}界を
+Dialogue: 0,0:01:02.66,0:01:02.88,ZHDay,,0,0,0,,把{\1c&H605700&}这个{\r}有了名字的{\1c&H605700&}世界{\r}
+Dialogue: 0,0:01:02.88,0:01:03.71,RomaDay,,0,0,0,,nazukerareta se{\1c&H605700&}kai{\r} o
+Dialogue: 0,0:01:02.88,0:01:03.71,JADay,,0,0,0,,名付けられた世{\1c&H605700&}界{\r}を
+Dialogue: 0,0:01:02.88,0:01:03.71,ZHDay,,0,0,0,,把{\1c&H605700&}这个{\r}有了名字的{\1c&H605700&}世界{\r}
+Dialogue: 0,0:01:03.71,0:01:03.86,RomaDay,,0,0,0,,nazukerareta sekai {\1c&H605700&}o{\r}
+Dialogue: 0,0:01:03.71,0:01:03.86,JADay,,0,0,0,,名付けられた世界{\1c&H605700&}を{\r}
+Dialogue: 0,0:01:03.71,0:01:03.86,ZHDay,,0,0,0,,{\1c&H605700&}把{\r}这个有了名字的世界
+Dialogue: 0,0:01:03.86,0:01:04.48,RomaDay,,0,0,0,,{\1c&H605700&}ha{\r}gashita toki
+Dialogue: 0,0:01:03.86,0:01:04.48,JADay,,0,0,0,,{\1c&H605700&}剥{\r}がした時
+Dialogue: 0,0:01:03.86,0:01:04.48,ZHDay,,0,0,0,,{\1c&H605700&}剥落的{\r}那一刻
+Dialogue: 0,0:01:04.48,0:01:04.74,RomaDay,,0,0,0,,ha{\1c&H605700&}ga{\r}shita toki
+Dialogue: 0,0:01:04.48,0:01:04.74,JADay,,0,0,0,,剥{\1c&H605700&}が{\r}した時
+Dialogue: 0,0:01:04.48,0:01:04.74,ZHDay,,0,0,0,,{\1c&H605700&}剥落的{\r}那一刻
+Dialogue: 0,0:01:04.74,0:01:04.95,RomaDay,,0,0,0,,haga{\1c&H605700&}shi{\r}ta toki
+Dialogue: 0,0:01:04.74,0:01:04.95,JADay,,0,0,0,,剥が{\1c&H605700&}し{\r}た時
+Dialogue: 0,0:01:04.74,0:01:04.95,ZHDay,,0,0,0,,{\1c&H605700&}剥落的{\r}那一刻
+Dialogue: 0,0:01:04.95,0:01:05.29,RomaDay,,0,0,0,,hagashi{\1c&H605700&}ta{\r} toki
+Dialogue: 0,0:01:04.95,0:01:05.29,JADay,,0,0,0,,剥がし{\1c&H605700&}た{\r}時
+Dialogue: 0,0:01:04.95,0:01:05.29,ZHDay,,0,0,0,,{\1c&H605700&}剥落的{\r}那一刻
+Dialogue: 0,0:01:05.29,0:01:06.14,RomaDay,,0,0,0,,hagashita {\1c&H605700&}toki{\r}
+Dialogue: 0,0:01:05.29,0:01:06.14,JADay,,0,0,0,,剥がした{\1c&H605700&}時{\r}
+Dialogue: 0,0:01:05.29,0:01:06.14,ZHDay,,0,0,0,,剥落的{\1c&H605700&}那一刻{\r}
+Dialogue: 0,0:01:06.14,0:01:06.16,RomaDay,,0,0,0,,hagashita {\1c&H605700&}toki{\r}
+Dialogue: 0,0:01:06.14,0:01:06.16,JADay,,0,0,0,,剥がした{\1c&H605700&}時{\r}
+Dialogue: 0,0:01:06.14,0:01:06.16,ZHDay,,0,0,0,,剥落的{\1c&H605700&}那一刻{\r}
+Dialogue: 0,0:01:06.16,0:01:06.52,RomaDay,,0,0,0,,{\1c&H605700&}so{\r}re wa nami no you ni
+Dialogue: 0,0:01:06.16,0:01:06.52,JADay,,0,0,0,,{\1c&H605700&}そ{\r}れは波のように
+Dialogue: 0,0:01:06.16,0:01:06.52,ZHDay,,0,0,0,,{\1c&H605700&}它{\r}就像波浪一样
+Dialogue: 0,0:01:06.52,0:01:06.86,RomaDay,,0,0,0,,so{\1c&H605700&}re{\r} wa nami no you ni
+Dialogue: 0,0:01:06.52,0:01:06.86,JADay,,0,0,0,,そ{\1c&H605700&}れ{\r}は波のように
+Dialogue: 0,0:01:06.52,0:01:06.86,ZHDay,,0,0,0,,{\1c&H605700&}它{\r}就像波浪一样
+Dialogue: 0,0:01:06.86,0:01:09.25,RomaDay,,0,0,0,,sore {\1c&H605700&}wa{\r} nami no you ni
+Dialogue: 0,0:01:06.86,0:01:09.25,JADay,,0,0,0,,それ{\1c&H605700&}は{\r}波のように
+Dialogue: 0,0:01:06.86,0:01:09.25,ZHDay,,0,0,0,,{\1c&H605700&}它{\r}就像波浪一样
+Dialogue: 0,0:01:09.25,0:01:09.99,RomaDay,,0,0,0,,sore wa {\1c&H605700&}nami{\r} no you ni
+Dialogue: 0,0:01:09.25,0:01:09.99,JADay,,0,0,0,,それは{\1c&H605700&}波{\r}のように
+Dialogue: 0,0:01:09.25,0:01:09.99,ZHDay,,0,0,0,,它就像{\1c&H605700&}波浪{\r}一样
+Dialogue: 0,0:01:09.99,0:01:10.97,RomaDay,,0,0,0,,sore wa nami {\1c&H605700&}no{\r} you ni
+Dialogue: 0,0:01:09.99,0:01:10.97,JADay,,0,0,0,,それは波{\1c&H605700&}の{\r}ように
+Dialogue: 0,0:01:09.99,0:01:10.97,ZHDay,,0,0,0,,它{\1c&H605700&}就像{\r}波浪{\1c&H605700&}一样{\r}
+Dialogue: 0,0:01:10.97,0:01:11.65,RomaDay,,0,0,0,,sore wa nami no {\1c&H605700&}you{\r} ni
+Dialogue: 0,0:01:10.97,0:01:11.65,JADay,,0,0,0,,それは波の{\1c&H605700&}よう{\r}に
+Dialogue: 0,0:01:10.97,0:01:11.65,ZHDay,,0,0,0,,它{\1c&H605700&}就像{\r}波浪{\1c&H605700&}一样{\r}
+Dialogue: 0,0:01:11.65,0:01:12.54,RomaDay,,0,0,0,,sore wa nami no you {\1c&H605700&}ni{\r}
+Dialogue: 0,0:01:11.65,0:01:12.54,JADay,,0,0,0,,それは波のよう{\1c&H605700&}に{\r}
+Dialogue: 0,0:01:11.65,0:01:12.54,ZHDay,,0,0,0,,它{\1c&H605700&}就像{\r}波浪{\1c&H605700&}一样{\r}
+Dialogue: 0,0:01:12.54,0:01:12.96,RomaDay,,0,0,0,,{\1c&H605700&}yubi{\r} nosukima o surinukete kiete
+Dialogue: 0,0:01:12.54,0:01:12.96,JADay,,0,0,0,,{\1c&H605700&}指{\r}の隙間をすり抜けて消えて…
+Dialogue: 0,0:01:12.54,0:01:12.96,ZHDay,,0,0,0,,穿过{\1c&H605700&}指缝{\r}，消失…
+Dialogue: 0,0:01:12.96,0:01:13.18,RomaDay,,0,0,0,,yubi {\1c&H605700&}no{\r}sukima o surinukete kiete
+Dialogue: 0,0:01:12.96,0:01:13.18,JADay,,0,0,0,,指{\1c&H605700&}の{\r}隙間をすり抜けて消えて…
+Dialogue: 0,0:01:12.96,0:01:13.18,ZHDay,,0,0,0,,穿过{\1c&H605700&}指缝{\r}，消失…
+Dialogue: 0,0:01:13.18,0:01:13.48,RomaDay,,0,0,0,,yubi no{\1c&H605700&}su{\r}kima o surinukete kiete
+Dialogue: 0,0:01:13.18,0:01:13.48,JADay,,0,0,0,,指の{\1c&H605700&}隙{\r}間をすり抜けて消えて…
+Dialogue: 0,0:01:13.18,0:01:13.48,ZHDay,,0,0,0,,穿过{\1c&H605700&}指缝{\r}，消失…
+Dialogue: 0,0:01:13.48,0:01:13.94,RomaDay,,0,0,0,,yubi nosu{\1c&H605700&}kima{\r} o surinukete kiete
+Dialogue: 0,0:01:13.48,0:01:13.94,JADay,,0,0,0,,指の隙{\1c&H605700&}間{\r}をすり抜けて消えて…
+Dialogue: 0,0:01:13.48,0:01:13.94,ZHDay,,0,0,0,,穿过{\1c&H605700&}指缝{\r}，消失…
+Dialogue: 0,0:01:13.94,0:01:14.07,RomaDay,,0,0,0,,yubi nosukima {\1c&H605700&}o{\r} surinukete kiete
+Dialogue: 0,0:01:13.94,0:01:14.07,JADay,,0,0,0,,指の隙間{\1c&H605700&}を{\r}すり抜けて消えて…
+Dialogue: 0,0:01:13.94,0:01:14.07,ZHDay,,0,0,0,,穿过{\1c&H605700&}指缝{\r}，消失…
+Dialogue: 0,0:01:14.07,0:01:14.54,RomaDay,,0,0,0,,yubi nosukima o {\1c&H605700&}su{\r}rinukete kiete
+Dialogue: 0,0:01:14.07,0:01:14.54,JADay,,0,0,0,,指の隙間を{\1c&H605700&}す{\r}り抜けて消えて…
+Dialogue: 0,0:01:14.07,0:01:14.54,ZHDay,,0,0,0,,{\1c&H605700&}穿过{\r}指缝，消失…
+Dialogue: 0,0:01:14.54,0:01:15.07,RomaDay,,0,0,0,,yubi nosukima o su{\1c&H605700&}ri{\r}nukete kiete
+Dialogue: 0,0:01:14.54,0:01:15.07,JADay,,0,0,0,,指の隙間をす{\1c&H605700&}り{\r}抜けて消えて…
+Dialogue: 0,0:01:14.54,0:01:15.07,ZHDay,,0,0,0,,{\1c&H605700&}穿过{\r}指缝，消失…
+Dialogue: 0,0:01:15.07,0:01:15.59,RomaDay,,0,0,0,,yubi nosukima o suri{\1c&H605700&}nu{\r}kete kiete
+Dialogue: 0,0:01:15.07,0:01:15.59,JADay,,0,0,0,,指の隙間をすり{\1c&H605700&}抜{\r}けて消えて…
+Dialogue: 0,0:01:15.07,0:01:15.59,ZHDay,,0,0,0,,{\1c&H605700&}穿过{\r}指缝，消失…
+Dialogue: 0,0:01:15.59,0:01:15.79,RomaDay,,0,0,0,,yubi nosukima o surinu{\1c&H605700&}ke{\r}te kiete
+Dialogue: 0,0:01:15.59,0:01:15.79,JADay,,0,0,0,,指の隙間をすり抜{\1c&H605700&}け{\r}て消えて…
+Dialogue: 0,0:01:15.59,0:01:15.79,ZHDay,,0,0,0,,{\1c&H605700&}穿过{\r}指缝，消失…
+Dialogue: 0,0:01:15.79,0:01:16.47,RomaDay,,0,0,0,,yubi nosukima o surinuke{\1c&H605700&}te{\r} kiete
+Dialogue: 0,0:01:15.79,0:01:16.47,JADay,,0,0,0,,指の隙間をすり抜け{\1c&H605700&}て{\r}消えて…
+Dialogue: 0,0:01:15.79,0:01:16.47,ZHDay,,0,0,0,,{\1c&H605700&}穿过{\r}指缝，消失…
+Dialogue: 0,0:01:16.47,0:01:16.99,RomaDay,,0,0,0,,yubi nosukima o surinukete {\1c&H605700&}ki{\r}ete
+Dialogue: 0,0:01:16.47,0:01:16.99,JADay,,0,0,0,,指の隙間をすり抜けて{\1c&H605700&}消{\r}えて…
+Dialogue: 0,0:01:16.47,0:01:16.99,ZHDay,,0,0,0,,穿过指缝，{\1c&H605700&}消失{\r}…
+Dialogue: 0,0:01:16.99,0:01:17.31,RomaDay,,0,0,0,,yubi nosukima o surinukete ki{\1c&H605700&}e{\r}te
+Dialogue: 0,0:01:16.99,0:01:17.31,JADay,,0,0,0,,指の隙間をすり抜けて消{\1c&H605700&}え{\r}て…
+Dialogue: 0,0:01:16.99,0:01:17.31,ZHDay,,0,0,0,,穿过指缝，{\1c&H605700&}消失{\r}…
+Dialogue: 0,0:01:17.31,0:01:18.02,RomaDay,,0,0,0,,yubi nosukima o surinukete kie{\1c&H605700&}te{\r}
+Dialogue: 0,0:01:17.31,0:01:18.02,JADay,,0,0,0,,指の隙間をすり抜けて消え{\1c&H605700&}て{\r}…
+Dialogue: 0,0:01:17.31,0:01:18.02,ZHDay,,0,0,0,,穿过指缝，{\1c&H605700&}消失{\r}…
+Dialogue: 0,0:01:18.02,0:01:18.12,RomaDay,,0,0,0,,{\1c&H605700&}katachi{\r} o kae kurikaesu
+Dialogue: 0,0:01:18.02,0:01:18.12,JADay,,0,0,0,,{\1c&H605700&}形{\r}を変え繰り返す
+Dialogue: 0,0:01:18.02,0:01:18.12,ZHDay,,0,0,0,,变换{\1c&H605700&}形状{\r}，一次又一次
+Dialogue: 0,0:01:18.12,0:01:18.83,Roma,,0,0,0,,{\1c&H9AE9FF&}katachi{\r} o kae kurikaesu
+Dialogue: 0,0:01:18.12,0:01:18.83,JA,,0,0,0,,{\1c&H9AE9FF&}形{\r}を変え繰り返す
+Dialogue: 0,0:01:18.12,0:01:18.83,ZH,,0,0,0,,变换{\1c&H9AE9FF&}形状{\r}，一次又一次
+Dialogue: 0,0:01:18.83,0:01:19.78,Roma,,0,0,0,,katachi {\1c&H9AE9FF&}o{\r} kae kurikaesu
+Dialogue: 0,0:01:18.83,0:01:19.78,JA,,0,0,0,,形{\1c&H9AE9FF&}を{\r}変え繰り返す
+Dialogue: 0,0:01:18.83,0:01:19.78,ZH,,0,0,0,,变换{\1c&H9AE9FF&}形状{\r}，一次又一次
+Dialogue: 0,0:01:19.78,0:01:20.13,Roma,,0,0,0,,katachi o {\1c&H9AE9FF&}ka{\r}e kurikaesu
+Dialogue: 0,0:01:19.78,0:01:20.13,JA,,0,0,0,,形を{\1c&H9AE9FF&}変{\r}え繰り返す
+Dialogue: 0,0:01:19.78,0:01:20.13,ZH,,0,0,0,,{\1c&H9AE9FF&}变换{\r}形状，一次又一次
+Dialogue: 0,0:01:20.13,0:01:20.50,Roma,,0,0,0,,katachi o ka{\1c&H9AE9FF&}e{\r} kurikaesu
+Dialogue: 0,0:01:20.13,0:01:20.50,JA,,0,0,0,,形を変{\1c&H9AE9FF&}え{\r}繰り返す
+Dialogue: 0,0:01:20.13,0:01:20.50,ZH,,0,0,0,,{\1c&H9AE9FF&}变换{\r}形状，一次又一次
+Dialogue: 0,0:01:20.50,0:01:21.14,Roma,,0,0,0,,katachi o kae {\1c&H9AE9FF&}ku{\r}rikaesu
+Dialogue: 0,0:01:20.50,0:01:21.14,JA,,0,0,0,,形を変え{\1c&H9AE9FF&}繰{\r}り返す
+Dialogue: 0,0:01:20.50,0:01:21.14,ZH,,0,0,0,,变换形状，{\1c&H9AE9FF&}一次又一次{\r}
+Dialogue: 0,0:01:21.14,0:01:21.79,Roma,,0,0,0,,katachi o kae ku{\1c&H9AE9FF&}ri{\r}kaesu
+Dialogue: 0,0:01:21.14,0:01:21.79,JA,,0,0,0,,形を変え繰{\1c&H9AE9FF&}り{\r}返す
+Dialogue: 0,0:01:21.14,0:01:21.79,ZH,,0,0,0,,变换形状，{\1c&H9AE9FF&}一次又一次{\r}
+Dialogue: 0,0:01:21.79,0:01:21.95,Roma,,0,0,0,,katachi o kae kurikaesu
+Dialogue: 0,0:01:21.79,0:01:21.95,JA,,0,0,0,,形を変え繰り返す
+Dialogue: 0,0:01:21.79,0:01:21.95,ZH,,0,0,0,,变换形状，一次又一次
+Dialogue: 0,0:01:21.95,0:01:22.71,Roma,,0,0,0,,katachi o kae kuri{\1c&H9AE9FF&}kae{\r}su
+Dialogue: 0,0:01:21.95,0:01:22.71,JA,,0,0,0,,形を変え繰り{\1c&H9AE9FF&}返{\r}す
+Dialogue: 0,0:01:21.95,0:01:22.71,ZH,,0,0,0,,变换形状，{\1c&H9AE9FF&}一次又一次{\r}
+Dialogue: 0,0:01:22.71,0:01:23.00,Roma,,0,0,0,,katachi o kae kurikae{\1c&H9AE9FF&}su{\r}
+Dialogue: 0,0:01:22.71,0:01:23.00,JA,,0,0,0,,形を変え繰り返{\1c&H9AE9FF&}す{\r}
+Dialogue: 0,0:01:22.71,0:01:23.00,ZH,,0,0,0,,变换形状，{\1c&H9AE9FF&}一次又一次{\r}
+Dialogue: 0,0:01:23.00,0:01:23.95,Roma,,0,0,0,,{\1c&H9AE9FF&}yume{\r} dake ga
+Dialogue: 0,0:01:23.00,0:01:23.95,JA,,0,0,0,,{\1c&H9AE9FF&}夢{\r}だけが
+Dialogue: 0,0:01:23.00,0:01:23.95,ZH,,0,0,0,,唯有{\1c&H9AE9FF&}梦{\r}
+Dialogue: 0,0:01:23.95,0:01:24.17,Roma,,0,0,0,,yume dake ga
+Dialogue: 0,0:01:23.95,0:01:24.17,JA,,0,0,0,,夢だけが
+Dialogue: 0,0:01:23.95,0:01:24.17,ZH,,0,0,0,,唯有梦
+Dialogue: 0,0:01:24.17,0:01:24.67,Roma,,0,0,0,,yume {\1c&H9AE9FF&}da{\r}ke ga
+Dialogue: 0,0:01:24.17,0:01:24.67,JA,,0,0,0,,夢{\1c&H9AE9FF&}だ{\r}けが
+Dialogue: 0,0:01:24.17,0:01:24.67,ZH,,0,0,0,,{\1c&H9AE9FF&}唯有{\r}梦
+Dialogue: 0,0:01:24.67,0:01:25.32,Roma,,0,0,0,,yume da{\1c&H9AE9FF&}ke{\r} ga
+Dialogue: 0,0:01:24.67,0:01:25.32,JA,,0,0,0,,夢だ{\1c&H9AE9FF&}け{\r}が
+Dialogue: 0,0:01:24.67,0:01:25.32,ZH,,0,0,0,,{\1c&H9AE9FF&}唯有{\r}梦
+Dialogue: 0,0:01:25.32,0:01:25.49,Roma,,0,0,0,,yume dake ga
+Dialogue: 0,0:01:25.32,0:01:25.49,JA,,0,0,0,,夢だけが
+Dialogue: 0,0:01:25.32,0:01:25.49,ZH,,0,0,0,,唯有梦
+Dialogue: 0,0:01:25.49,0:01:25.56,Roma,,0,0,0,,yume dake {\1c&H9AE9FF&}ga{\r}
+Dialogue: 0,0:01:25.49,0:01:25.56,JA,,0,0,0,,夢だけ{\1c&H9AE9FF&}が{\r}
+Dialogue: 0,0:01:25.49,0:01:25.56,ZH,,0,0,0,,{\1c&H9AE9FF&}唯有{\r}梦
+Dialogue: 0,0:01:25.56,0:01:26.55,Roma,,0,0,0,,{\1c&H9AE9FF&}watashi{\r} o tsunaideiru
+Dialogue: 0,0:01:25.56,0:01:26.55,JA,,0,0,0,,{\1c&H9AE9FF&}私{\r}を繋いでいる
+Dialogue: 0,0:01:25.56,0:01:26.55,ZH,,0,0,0,,还牵系着{\1c&H9AE9FF&}我{\r}
+Dialogue: 0,0:01:26.55,0:01:27.41,Roma,,0,0,0,,watashi {\1c&H9AE9FF&}o{\r} tsunaideiru
+Dialogue: 0,0:01:26.55,0:01:27.41,JA,,0,0,0,,私{\1c&H9AE9FF&}を{\r}繋いでいる
+Dialogue: 0,0:01:26.55,0:01:27.41,ZH,,0,0,0,,还牵系着{\1c&H9AE9FF&}我{\r}
+Dialogue: 0,0:01:27.41,0:01:28.45,Roma,,0,0,0,,watashi o {\1c&H9AE9FF&}tsuna{\r}ideiru
+Dialogue: 0,0:01:27.41,0:01:28.45,JA,,0,0,0,,私を{\1c&H9AE9FF&}繋{\r}いでいる
+Dialogue: 0,0:01:27.41,0:01:28.45,ZH,,0,0,0,,{\1c&H9AE9FF&}还牵系着{\r}我
+Dialogue: 0,0:01:28.45,0:01:28.76,Roma,,0,0,0,,watashi o tsuna{\1c&H9AE9FF&}i{\r}deiru
+Dialogue: 0,0:01:28.45,0:01:28.76,JA,,0,0,0,,私を繋{\1c&H9AE9FF&}い{\r}でいる
+Dialogue: 0,0:01:28.45,0:01:28.76,ZH,,0,0,0,,{\1c&H9AE9FF&}还牵系着{\r}我
+Dialogue: 0,0:01:28.76,0:01:29.01,Roma,,0,0,0,,watashi o tsunai{\1c&H9AE9FF&}de{\r}iru
+Dialogue: 0,0:01:28.76,0:01:29.01,JA,,0,0,0,,私を繋い{\1c&H9AE9FF&}で{\r}いる
+Dialogue: 0,0:01:28.76,0:01:29.01,ZH,,0,0,0,,{\1c&H9AE9FF&}还牵系着{\r}我
+Dialogue: 0,0:01:29.01,0:01:29.13,Roma,,0,0,0,,watashi o tsunaide{\1c&H9AE9FF&}i{\r}ru
+Dialogue: 0,0:01:29.01,0:01:29.13,JA,,0,0,0,,私を繋いで{\1c&H9AE9FF&}い{\r}る
+Dialogue: 0,0:01:29.01,0:01:29.13,ZH,,0,0,0,,{\1c&H9AE9FF&}还牵系着{\r}我
+Dialogue: 0,0:01:29.13,0:01:29.30,Roma,,0,0,0,,watashi o tsunaide{\1c&H9AE9FF&}i{\r}ru
+Dialogue: 0,0:01:29.13,0:01:29.30,JA,,0,0,0,,私を繋いで{\1c&H9AE9FF&}い{\r}る
+Dialogue: 0,0:01:29.13,0:01:29.30,ZH,,0,0,0,,{\1c&H9AE9FF&}还牵系着{\r}我
+Dialogue: 0,0:01:29.30,0:01:30.31,Roma,,0,0,0,,watashi o tsunaidei{\1c&H9AE9FF&}ru{\r}
+Dialogue: 0,0:01:29.30,0:01:30.31,JA,,0,0,0,,私を繋いでい{\1c&H9AE9FF&}る{\r}
+Dialogue: 0,0:01:29.30,0:01:30.31,ZH,,0,0,0,,{\1c&H9AE9FF&}还牵系着{\r}我
+Dialogue: 0,0:02:04.49,0:02:05.11,Roma,,0,0,0,,{\1c&H9AE9FF&}yoru{\r} nonaka o samayotteiru
+Dialogue: 0,0:02:04.49,0:02:05.11,JA,,0,0,0,,{\1c&H9AE9FF&}夜{\r}の中を彷徨っている
+Dialogue: 0,0:02:04.49,0:02:05.11,ZH,,0,0,0,,在{\1c&H9AE9FF&}夜色深处{\r}徘徊
+Dialogue: 0,0:02:05.11,0:02:05.53,Roma,,0,0,0,,yoru {\1c&H9AE9FF&}no{\r}naka o samayotteiru
+Dialogue: 0,0:02:05.11,0:02:05.53,JA,,0,0,0,,夜{\1c&H9AE9FF&}の{\r}中を彷徨っている
+Dialogue: 0,0:02:05.11,0:02:05.53,ZH,,0,0,0,,在{\1c&H9AE9FF&}夜色深处{\r}徘徊
+Dialogue: 0,0:02:05.53,0:02:06.61,Roma,,0,0,0,,yoru no{\1c&H9AE9FF&}naka{\r} o samayotteiru
+Dialogue: 0,0:02:05.53,0:02:06.61,JA,,0,0,0,,夜の{\1c&H9AE9FF&}中{\r}を彷徨っている
+Dialogue: 0,0:02:05.53,0:02:06.61,ZH,,0,0,0,,在{\1c&H9AE9FF&}夜色深处{\r}徘徊
+Dialogue: 0,0:02:06.61,0:02:06.68,Roma,,0,0,0,,yoru nonaka {\1c&H9AE9FF&}o{\r} samayotteiru
+Dialogue: 0,0:02:06.61,0:02:06.68,JA,,0,0,0,,夜の中{\1c&H9AE9FF&}を{\r}彷徨っている
+Dialogue: 0,0:02:06.61,0:02:06.68,ZH,,0,0,0,,{\1c&H9AE9FF&}在{\r}夜色深处徘徊
+Dialogue: 0,0:02:06.68,0:02:07.60,Roma,,0,0,0,,yoru nonaka o {\1c&H9AE9FF&}samayo{\r}tteiru
+Dialogue: 0,0:02:06.68,0:02:07.60,JA,,0,0,0,,夜の中を{\1c&H9AE9FF&}彷徨{\r}っている
+Dialogue: 0,0:02:06.68,0:02:07.60,ZH,,0,0,0,,在夜色深处{\1c&H9AE9FF&}徘徊{\r}
+Dialogue: 0,0:02:07.60,0:02:07.84,Roma,,0,0,0,,yoru nonaka o samayo{\1c&H9AE9FF&}t{\r}teiru
+Dialogue: 0,0:02:07.60,0:02:07.84,JA,,0,0,0,,夜の中を彷徨{\1c&H9AE9FF&}っ{\r}ている
+Dialogue: 0,0:02:07.60,0:02:07.84,ZH,,0,0,0,,在夜色深处{\1c&H9AE9FF&}徘徊{\r}
+Dialogue: 0,0:02:07.84,0:02:07.91,Roma,,0,0,0,,yoru nonaka o samayot{\1c&H9AE9FF&}te{\r}iru
+Dialogue: 0,0:02:07.84,0:02:07.91,JA,,0,0,0,,夜の中を彷徨っ{\1c&H9AE9FF&}て{\r}いる
+Dialogue: 0,0:02:07.84,0:02:07.91,ZH,,0,0,0,,在夜色深处{\1c&H9AE9FF&}徘徊{\r}
+Dialogue: 0,0:02:07.91,0:02:07.98,Roma,,0,0,0,,yoru nonaka o samayotte{\1c&H9AE9FF&}i{\r}ru
+Dialogue: 0,0:02:07.91,0:02:07.98,JA,,0,0,0,,夜の中を彷徨って{\1c&H9AE9FF&}い{\r}る
+Dialogue: 0,0:02:07.91,0:02:07.98,ZH,,0,0,0,,在夜色深处{\1c&H9AE9FF&}徘徊{\r}
+Dialogue: 0,0:02:07.98,0:02:08.94,Roma,,0,0,0,,yoru nonaka o samayottei{\1c&H9AE9FF&}ru{\r}
+Dialogue: 0,0:02:07.98,0:02:08.94,JA,,0,0,0,,夜の中を彷徨ってい{\1c&H9AE9FF&}る{\r}
+Dialogue: 0,0:02:07.98,0:02:08.94,ZH,,0,0,0,,在夜色深处{\1c&H9AE9FF&}徘徊{\r}
+Dialogue: 0,0:02:09.57,0:02:10.11,Roma,,0,0,0,,{\1c&H9AE9FF&}utsu{\r}rou kisetsu no wasuremono
+Dialogue: 0,0:02:09.57,0:02:10.11,JA,,0,0,0,,{\1c&H9AE9FF&}移{\r}ろう季節の忘れ物
+Dialogue: 0,0:02:09.57,0:02:10.11,ZH,,0,0,0,,是{\1c&H9AE9FF&}流转的{\r}季节落下的东西
+Dialogue: 0,0:02:10.11,0:02:10.51,Roma,,0,0,0,,utsu{\1c&H9AE9FF&}ro{\r}u kisetsu no wasuremono
+Dialogue: 0,0:02:10.11,0:02:10.51,JA,,0,0,0,,移{\1c&H9AE9FF&}ろ{\r}う季節の忘れ物
+Dialogue: 0,0:02:10.11,0:02:10.51,ZH,,0,0,0,,是{\1c&H9AE9FF&}流转的{\r}季节落下的东西
+Dialogue: 0,0:02:10.51,0:02:10.59,Roma,,0,0,0,,utsuro{\1c&H9AE9FF&}u{\r} kisetsu no wasuremono
+Dialogue: 0,0:02:10.51,0:02:10.59,JA,,0,0,0,,移ろ{\1c&H9AE9FF&}う{\r}季節の忘れ物
+Dialogue: 0,0:02:10.51,0:02:10.59,ZH,,0,0,0,,是{\1c&H9AE9FF&}流转的{\r}季节落下的东西
+Dialogue: 0,0:02:10.59,0:02:10.77,Roma,,0,0,0,,utsurou {\1c&H9AE9FF&}ki{\r}setsu no wasuremono
+Dialogue: 0,0:02:10.59,0:02:10.77,JA,,0,0,0,,移ろう{\1c&H9AE9FF&}季{\r}節の忘れ物
+Dialogue: 0,0:02:10.59,0:02:10.77,ZH,,0,0,0,,是流转的{\1c&H9AE9FF&}季节{\r}落下的东西
+Dialogue: 0,0:02:10.77,0:02:11.33,Roma,,0,0,0,,utsurou ki{\1c&H9AE9FF&}setsu{\r} no wasuremono
+Dialogue: 0,0:02:10.77,0:02:11.33,JA,,0,0,0,,移ろう季{\1c&H9AE9FF&}節{\r}の忘れ物
+Dialogue: 0,0:02:10.77,0:02:11.33,ZH,,0,0,0,,是流转的{\1c&H9AE9FF&}季节{\r}落下的东西
+Dialogue: 0,0:02:11.33,0:02:12.34,Roma,,0,0,0,,utsurou kisetsu {\1c&H9AE9FF&}no{\r} wasuremono
+Dialogue: 0,0:02:11.33,0:02:12.34,JA,,0,0,0,,移ろう季節{\1c&H9AE9FF&}の{\r}忘れ物
+Dialogue: 0,0:02:11.33,0:02:12.34,ZH,,0,0,0,,是流转的{\1c&H9AE9FF&}季节{\r}落下的东西
+Dialogue: 0,0:02:12.34,0:02:12.86,Roma,,0,0,0,,utsurou kisetsu no {\1c&H9AE9FF&}wasu{\r}remono
+Dialogue: 0,0:02:12.34,0:02:12.86,JA,,0,0,0,,移ろう季節の{\1c&H9AE9FF&}忘{\r}れ物
+Dialogue: 0,0:02:12.34,0:02:12.86,ZH,,0,0,0,,{\1c&H9AE9FF&}是{\r}流转的季节{\1c&H9AE9FF&}落下的东西{\r}
+Dialogue: 0,0:02:12.86,0:02:13.22,Roma,,0,0,0,,utsurou kisetsu no wasu{\1c&H9AE9FF&}re{\r}mono
+Dialogue: 0,0:02:12.86,0:02:13.22,JA,,0,0,0,,移ろう季節の忘{\1c&H9AE9FF&}れ{\r}物
+Dialogue: 0,0:02:12.86,0:02:13.22,ZH,,0,0,0,,{\1c&H9AE9FF&}是{\r}流转的季节{\1c&H9AE9FF&}落下的东西{\r}
+Dialogue: 0,0:02:13.22,0:02:14.20,Roma,,0,0,0,,utsurou kisetsu no wasure{\1c&H9AE9FF&}mono{\r}
+Dialogue: 0,0:02:13.22,0:02:14.20,JA,,0,0,0,,移ろう季節の忘れ{\1c&H9AE9FF&}物{\r}
+Dialogue: 0,0:02:13.22,0:02:14.20,ZH,,0,0,0,,{\1c&H9AE9FF&}是{\r}流转的季节{\1c&H9AE9FF&}落下的东西{\r}
+Dialogue: 0,0:02:14.20,0:02:14.58,Roma,,0,0,0,,{\1c&H9AE9FF&}dare{\r}ka o omou kotoba wa
+Dialogue: 0,0:02:14.20,0:02:14.58,JA,,0,0,0,,{\1c&H9AE9FF&}誰{\r}かを思う言葉は
+Dialogue: 0,0:02:14.20,0:02:14.58,ZH,,0,0,0,,那些话语，思念着{\1c&H9AE9FF&}某个人{\r}
+Dialogue: 0,0:02:14.58,0:02:14.84,Roma,,0,0,0,,dare{\1c&H9AE9FF&}ka{\r} o omou kotoba wa
+Dialogue: 0,0:02:14.58,0:02:14.84,JA,,0,0,0,,誰{\1c&H9AE9FF&}か{\r}を思う言葉は
+Dialogue: 0,0:02:14.58,0:02:14.84,ZH,,0,0,0,,那些话语，思念着{\1c&H9AE9FF&}某个人{\r}
+Dialogue: 0,0:02:14.84,0:02:16.92,Roma,,0,0,0,,dareka {\1c&H9AE9FF&}o{\r} omou kotoba wa
+Dialogue: 0,0:02:14.84,0:02:16.92,JA,,0,0,0,,誰か{\1c&H9AE9FF&}を{\r}思う言葉は
+Dialogue: 0,0:02:14.84,0:02:16.92,ZH,,0,0,0,,那些话语，思念着{\1c&H9AE9FF&}某个人{\r}
+Dialogue: 0,0:02:16.92,0:02:17.83,Roma,,0,0,0,,dareka o {\1c&H9AE9FF&}omo{\r}u kotoba wa
+Dialogue: 0,0:02:16.92,0:02:17.83,JA,,0,0,0,,誰かを{\1c&H9AE9FF&}思{\r}う言葉は
+Dialogue: 0,0:02:16.92,0:02:17.83,ZH,,0,0,0,,那些话语，{\1c&H9AE9FF&}思念着{\r}某个人
+Dialogue: 0,0:02:17.83,0:02:18.00,Roma,,0,0,0,,dareka o omou kotoba wa
+Dialogue: 0,0:02:17.83,0:02:18.00,JA,,0,0,0,,誰かを思う言葉は
+Dialogue: 0,0:02:17.83,0:02:18.00,ZH,,0,0,0,,那些话语，思念着某个人
+Dialogue: 0,0:02:18.00,0:02:18.07,Roma,,0,0,0,,dareka o omo{\1c&H9AE9FF&}u{\r} kotoba wa
+Dialogue: 0,0:02:18.00,0:02:18.07,JA,,0,0,0,,誰かを思{\1c&H9AE9FF&}う{\r}言葉は
+Dialogue: 0,0:02:18.00,0:02:18.07,ZH,,0,0,0,,那些话语，{\1c&H9AE9FF&}思念着{\r}某个人
+Dialogue: 0,0:02:18.07,0:02:18.37,Roma,,0,0,0,,dareka o omou {\1c&H9AE9FF&}koto{\r}ba wa
+Dialogue: 0,0:02:18.07,0:02:18.37,JA,,0,0,0,,誰かを思う{\1c&H9AE9FF&}言{\r}葉は
+Dialogue: 0,0:02:18.07,0:02:18.37,ZH,,0,0,0,,{\1c&H9AE9FF&}那些话语{\r}，思念着某个人
+Dialogue: 0,0:02:18.37,0:02:18.87,Roma,,0,0,0,,dareka o omou koto{\1c&H9AE9FF&}ba{\r} wa
+Dialogue: 0,0:02:18.37,0:02:18.87,JA,,0,0,0,,誰かを思う言{\1c&H9AE9FF&}葉{\r}は
+Dialogue: 0,0:02:18.37,0:02:18.87,ZH,,0,0,0,,{\1c&H9AE9FF&}那些话语{\r}，思念着某个人
+Dialogue: 0,0:02:18.87,0:02:19.86,Roma,,0,0,0,,dareka o omou kotoba {\1c&H9AE9FF&}wa{\r}
+Dialogue: 0,0:02:18.87,0:02:19.86,JA,,0,0,0,,誰かを思う言葉{\1c&H9AE9FF&}は{\r}
+Dialogue: 0,0:02:18.87,0:02:19.86,ZH,,0,0,0,,{\1c&H9AE9FF&}那些话语{\r}，思念着某个人
+Dialogue: 0,0:02:20.14,0:02:20.20,Roma,,0,0,0,,{\1c&H9AE9FF&}dare{\r}ka no omoi ni kizukenai mama
+Dialogue: 0,0:02:20.14,0:02:20.20,JA,,0,0,0,,{\1c&H9AE9FF&}誰{\r}かの想いに気付けないまま
+Dialogue: 0,0:02:20.14,0:02:20.20,ZH,,0,0,0,,却始终没察觉{\1c&H9AE9FF&}另一个人的{\r}心意
+Dialogue: 0,0:02:20.20,0:02:20.54,Roma,,0,0,0,,dare{\1c&H9AE9FF&}ka{\r} no omoi ni kizukenai mama
+Dialogue: 0,0:02:20.20,0:02:20.54,JA,,0,0,0,,誰{\1c&H9AE9FF&}か{\r}の想いに気付けないまま
+Dialogue: 0,0:02:20.20,0:02:20.54,ZH,,0,0,0,,却始终没察觉{\1c&H9AE9FF&}另一个人的{\r}心意
+Dialogue: 0,0:02:20.54,0:02:21.74,Roma,,0,0,0,,dareka {\1c&H9AE9FF&}no{\r} omoi ni kizukenai mama
+Dialogue: 0,0:02:20.54,0:02:21.74,JA,,0,0,0,,誰か{\1c&H9AE9FF&}の{\r}想いに気付けないまま
+Dialogue: 0,0:02:20.54,0:02:21.74,ZH,,0,0,0,,却始终没察觉{\1c&H9AE9FF&}另一个人的{\r}心意
+Dialogue: 0,0:02:21.74,0:02:22.07,Roma,,0,0,0,,dareka no {\1c&H9AE9FF&}omo{\r}i ni kizukenai mama
+Dialogue: 0,0:02:21.74,0:02:22.07,JA,,0,0,0,,誰かの{\1c&H9AE9FF&}想{\r}いに気付けないまま
+Dialogue: 0,0:02:21.74,0:02:22.07,ZH,,0,0,0,,却始终没察觉另一个人的{\1c&H9AE9FF&}心意{\r}
+Dialogue: 0,0:02:22.07,0:02:22.14,Roma,,0,0,0,,dareka no omo{\1c&H9AE9FF&}i{\r} ni kizukenai mama
+Dialogue: 0,0:02:22.07,0:02:22.14,JA,,0,0,0,,誰かの想{\1c&H9AE9FF&}い{\r}に気付けないまま
+Dialogue: 0,0:02:22.07,0:02:22.14,ZH,,0,0,0,,却始终没察觉另一个人的{\1c&H9AE9FF&}心意{\r}
+Dialogue: 0,0:02:22.14,0:02:22.62,Roma,,0,0,0,,dareka no omoi {\1c&H9AE9FF&}ni{\r} kizukenai mama
+Dialogue: 0,0:02:22.14,0:02:22.62,JA,,0,0,0,,誰かの想い{\1c&H9AE9FF&}に{\r}気付けないまま
+Dialogue: 0,0:02:22.14,0:02:22.62,ZH,,0,0,0,,却始终没察觉另一个人的{\1c&H9AE9FF&}心意{\r}
+Dialogue: 0,0:02:22.62,0:02:22.96,Roma,,0,0,0,,dareka no omoi ni {\1c&H9AE9FF&}ki{\r}zukenai mama
+Dialogue: 0,0:02:22.62,0:02:22.96,JA,,0,0,0,,誰かの想いに{\1c&H9AE9FF&}気{\r}付けないまま
+Dialogue: 0,0:02:22.62,0:02:22.96,ZH,,0,0,0,,却始终{\1c&H9AE9FF&}没察觉{\r}另一个人的心意
+Dialogue: 0,0:02:22.96,0:02:23.50,Roma,,0,0,0,,dareka no omoi ni ki{\1c&H9AE9FF&}zu{\r}kenai mama
+Dialogue: 0,0:02:22.96,0:02:23.50,JA,,0,0,0,,誰かの想いに気{\1c&H9AE9FF&}付{\r}けないまま
+Dialogue: 0,0:02:22.96,0:02:23.50,ZH,,0,0,0,,却始终{\1c&H9AE9FF&}没察觉{\r}另一个人的心意
+Dialogue: 0,0:02:23.50,0:02:23.80,Roma,,0,0,0,,dareka no omoi ni kizu{\1c&H9AE9FF&}ke{\r}nai mama
+Dialogue: 0,0:02:23.50,0:02:23.80,JA,,0,0,0,,誰かの想いに気付{\1c&H9AE9FF&}け{\r}ないまま
+Dialogue: 0,0:02:23.50,0:02:23.80,ZH,,0,0,0,,却始终{\1c&H9AE9FF&}没察觉{\r}另一个人的心意
+Dialogue: 0,0:02:23.80,0:02:24.41,Roma,,0,0,0,,dareka no omoi ni kizuke{\1c&H9AE9FF&}na{\r}i mama
+Dialogue: 0,0:02:23.80,0:02:24.41,JA,,0,0,0,,誰かの想いに気付け{\1c&H9AE9FF&}な{\r}いまま
+Dialogue: 0,0:02:23.80,0:02:24.41,ZH,,0,0,0,,却始终{\1c&H9AE9FF&}没察觉{\r}另一个人的心意
+Dialogue: 0,0:02:24.41,0:02:24.53,Roma,,0,0,0,,dareka no omoi ni kizukenai mama
+Dialogue: 0,0:02:24.41,0:02:24.53,JA,,0,0,0,,誰かの想いに気付けないまま
+Dialogue: 0,0:02:24.41,0:02:24.53,ZH,,0,0,0,,却始终没察觉另一个人的心意
+Dialogue: 0,0:02:24.53,0:02:24.79,Roma,,0,0,0,,dareka no omoi ni kizukena{\1c&H9AE9FF&}i{\r} mama
+Dialogue: 0,0:02:24.53,0:02:24.79,JA,,0,0,0,,誰かの想いに気付けな{\1c&H9AE9FF&}い{\r}まま
+Dialogue: 0,0:02:24.53,0:02:24.79,ZH,,0,0,0,,却始终{\1c&H9AE9FF&}没察觉{\r}另一个人的心意
+Dialogue: 0,0:02:24.79,0:02:24.89,Roma,,0,0,0,,dareka no omoi ni kizukenai {\1c&H9AE9FF&}ma{\r}ma
+Dialogue: 0,0:02:24.79,0:02:24.89,JA,,0,0,0,,誰かの想いに気付けない{\1c&H9AE9FF&}ま{\r}ま
+Dialogue: 0,0:02:24.79,0:02:24.89,ZH,,0,0,0,,{\1c&H9AE9FF&}却始终{\r}没察觉另一个人的心意
+Dialogue: 0,0:02:24.89,0:02:25.38,Roma,,0,0,0,,dareka no omoi ni kizukenai ma{\1c&H9AE9FF&}ma{\r}
+Dialogue: 0,0:02:24.89,0:02:25.38,JA,,0,0,0,,誰かの想いに気付けないま{\1c&H9AE9FF&}ま{\r}
+Dialogue: 0,0:02:24.89,0:02:25.38,ZH,,0,0,0,,{\1c&H9AE9FF&}却始终{\r}没察觉另一个人的心意
+Dialogue: 0,0:02:25.38,0:02:25.56,Roma,,0,0,0,,dareka no omoi ni kizukenai ma{\1c&H9AE9FF&}ma{\r}
+Dialogue: 0,0:02:25.38,0:02:25.56,JA,,0,0,0,,誰かの想いに気付けないま{\1c&H9AE9FF&}ま{\r}
+Dialogue: 0,0:02:25.38,0:02:25.56,ZH,,0,0,0,,{\1c&H9AE9FF&}却始终{\r}没察觉另一个人的心意
+Dialogue: 0,0:02:25.56,0:02:25.91,Roma,,0,0,0,,{\1c&H9AE9FF&}su{\r}ki tooru
+Dialogue: 0,0:02:25.56,0:02:25.91,JA,,0,0,0,,{\1c&H9AE9FF&}透{\r}き通る
+Dialogue: 0,0:02:25.56,0:02:25.91,ZH,,0,0,0,,{\1c&H9AE9FF&}清澈{\r}透亮
+Dialogue: 0,0:02:25.91,0:02:27.28,Roma,,0,0,0,,su{\1c&H9AE9FF&}ki{\r} tooru
+Dialogue: 0,0:02:25.91,0:02:27.28,JA,,0,0,0,,透{\1c&H9AE9FF&}き{\r}通る
+Dialogue: 0,0:02:25.91,0:02:27.28,ZH,,0,0,0,,{\1c&H9AE9FF&}清澈{\r}透亮
+Dialogue: 0,0:02:27.28,0:02:27.57,Roma,,0,0,0,,suki {\1c&H9AE9FF&}too{\r}ru
+Dialogue: 0,0:02:27.28,0:02:27.57,JA,,0,0,0,,透き{\1c&H9AE9FF&}通{\r}る
+Dialogue: 0,0:02:27.28,0:02:27.57,ZH,,0,0,0,,清澈{\1c&H9AE9FF&}透亮{\r}
+Dialogue: 0,0:02:27.57,0:02:29.12,Roma,,0,0,0,,suki too{\1c&H9AE9FF&}ru{\r}
+Dialogue: 0,0:02:27.57,0:02:29.12,JA,,0,0,0,,透き通{\1c&H9AE9FF&}る{\r}
+Dialogue: 0,0:02:27.57,0:02:29.12,ZH,,0,0,0,,清澈{\1c&H9AE9FF&}透亮{\r}
+Dialogue: 0,0:02:29.12,0:02:30.51,Roma,,0,0,0,,{\1c&H9AE9FF&}kagami{\r} no you ni nagu
+Dialogue: 0,0:02:29.12,0:02:30.51,JA,,0,0,0,,{\1c&H9AE9FF&}鏡{\r}のように凪ぐ
+Dialogue: 0,0:02:29.12,0:02:30.51,ZH,,0,0,0,,如{\1c&H9AE9FF&}镜{\r}一般平静
+Dialogue: 0,0:02:30.51,0:02:30.71,Roma,,0,0,0,,kagami {\1c&H9AE9FF&}no{\r} you ni nagu
+Dialogue: 0,0:02:30.51,0:02:30.71,JA,,0,0,0,,鏡{\1c&H9AE9FF&}の{\r}ように凪ぐ
+Dialogue: 0,0:02:30.51,0:02:30.71,ZH,,0,0,0,,{\1c&H9AE9FF&}如{\r}镜{\1c&H9AE9FF&}一般{\r}平静
+Dialogue: 0,0:02:30.71,0:02:31.36,Roma,,0,0,0,,kagami no {\1c&H9AE9FF&}you{\r} ni nagu
+Dialogue: 0,0:02:30.71,0:02:31.36,JA,,0,0,0,,鏡の{\1c&H9AE9FF&}よう{\r}に凪ぐ
+Dialogue: 0,0:02:30.71,0:02:31.36,ZH,,0,0,0,,{\1c&H9AE9FF&}如{\r}镜{\1c&H9AE9FF&}一般{\r}平静
+Dialogue: 0,0:02:31.36,0:02:32.07,Roma,,0,0,0,,kagami no you ni nagu
+Dialogue: 0,0:02:31.36,0:02:32.07,JA,,0,0,0,,鏡のように凪ぐ
+Dialogue: 0,0:02:31.36,0:02:32.07,ZH,,0,0,0,,如镜一般平静
+Dialogue: 0,0:02:32.07,0:02:32.44,Roma,,0,0,0,,kagami no you {\1c&H9AE9FF&}ni{\r} nagu
+Dialogue: 0,0:02:32.07,0:02:32.44,JA,,0,0,0,,鏡のよう{\1c&H9AE9FF&}に{\r}凪ぐ
+Dialogue: 0,0:02:32.07,0:02:32.44,ZH,,0,0,0,,{\1c&H9AE9FF&}如{\r}镜{\1c&H9AE9FF&}一般{\r}平静
+Dialogue: 0,0:02:32.44,0:02:33.26,Roma,,0,0,0,,kagami no you ni nagu
+Dialogue: 0,0:02:32.44,0:02:33.26,JA,,0,0,0,,鏡のように凪ぐ
+Dialogue: 0,0:02:32.44,0:02:33.26,ZH,,0,0,0,,如镜一般平静
+Dialogue: 0,0:02:33.26,0:02:33.48,Roma,,0,0,0,,kagami no you ni {\1c&H9AE9FF&}na{\r}gu
+Dialogue: 0,0:02:33.26,0:02:33.48,JA,,0,0,0,,鏡のように{\1c&H9AE9FF&}凪{\r}ぐ
+Dialogue: 0,0:02:33.26,0:02:33.48,ZH,,0,0,0,,如镜一般{\1c&H9AE9FF&}平静{\r}
+Dialogue: 0,0:02:33.48,0:02:34.16,Roma,,0,0,0,,kagami no you ni na{\1c&H9AE9FF&}gu{\r}
+Dialogue: 0,0:02:33.48,0:02:34.16,JA,,0,0,0,,鏡のように凪{\1c&H9AE9FF&}ぐ{\r}
+Dialogue: 0,0:02:33.48,0:02:34.16,ZH,,0,0,0,,如镜一般{\1c&H9AE9FF&}平静{\r}
+Dialogue: 0,0:02:34.59,0:02:34.81,Roma,,0,0,0,,{\1c&H9AE9FF&}sui{\r}men no kanpeki na kinkou
+Dialogue: 0,0:02:34.59,0:02:34.81,JA,,0,0,0,,{\1c&H9AE9FF&}水{\r}面の完璧な均衡
+Dialogue: 0,0:02:34.59,0:02:34.81,ZH,,0,0,0,,{\1c&H9AE9FF&}水面{\r}完美的平衡
+Dialogue: 0,0:02:34.81,0:02:35.53,Roma,,0,0,0,,sui{\1c&H9AE9FF&}men{\r} no kanpeki na kinkou
+Dialogue: 0,0:02:34.81,0:02:35.53,JA,,0,0,0,,水{\1c&H9AE9FF&}面{\r}の完璧な均衡
+Dialogue: 0,0:02:34.81,0:02:35.53,ZH,,0,0,0,,{\1c&H9AE9FF&}水面{\r}完美的平衡
+Dialogue: 0,0:02:35.53,0:02:35.83,Roma,,0,0,0,,suimen {\1c&H9AE9FF&}no{\r} kanpeki na kinkou
+Dialogue: 0,0:02:35.53,0:02:35.83,JA,,0,0,0,,水面{\1c&H9AE9FF&}の{\r}完璧な均衡
+Dialogue: 0,0:02:35.53,0:02:35.83,ZH,,0,0,0,,{\1c&H9AE9FF&}水面{\r}完美的平衡
+Dialogue: 0,0:02:35.83,0:02:37.55,Roma,,0,0,0,,suimen no {\1c&H9AE9FF&}kan{\r}peki na kinkou
+Dialogue: 0,0:02:35.83,0:02:37.55,JA,,0,0,0,,水面の{\1c&H9AE9FF&}完{\r}璧な均衡
+Dialogue: 0,0:02:35.83,0:02:37.55,ZH,,0,0,0,,水面{\1c&H9AE9FF&}完美的{\r}平衡
+Dialogue: 0,0:02:37.55,0:02:38.90,Roma,,0,0,0,,suimen no kan{\1c&H9AE9FF&}peki{\r} na kinkou
+Dialogue: 0,0:02:37.55,0:02:38.90,JA,,0,0,0,,水面の完{\1c&H9AE9FF&}璧{\r}な均衡
+Dialogue: 0,0:02:37.55,0:02:38.90,ZH,,0,0,0,,水面{\1c&H9AE9FF&}完美的{\r}平衡
+Dialogue: 0,0:02:38.90,0:02:40.10,Roma,,0,0,0,,suimen no kanpeki {\1c&H9AE9FF&}na{\r} kinkou
+Dialogue: 0,0:02:38.90,0:02:40.10,JA,,0,0,0,,水面の完璧{\1c&H9AE9FF&}な{\r}均衡
+Dialogue: 0,0:02:38.90,0:02:40.10,ZH,,0,0,0,,水面{\1c&H9AE9FF&}完美的{\r}平衡
+Dialogue: 0,0:02:40.10,0:02:40.34,Roma,,0,0,0,,suimen no kanpeki na {\1c&H9AE9FF&}kin{\r}kou
+Dialogue: 0,0:02:40.10,0:02:40.34,JA,,0,0,0,,水面の完璧な{\1c&H9AE9FF&}均{\r}衡
+Dialogue: 0,0:02:40.10,0:02:40.34,ZH,,0,0,0,,水面完美的{\1c&H9AE9FF&}平衡{\r}
+Dialogue: 0,0:02:40.34,0:02:41.45,Roma,,0,0,0,,suimen no kanpeki na kin{\1c&H9AE9FF&}kou{\r}
+Dialogue: 0,0:02:40.34,0:02:41.45,JA,,0,0,0,,水面の完璧な均{\1c&H9AE9FF&}衡{\r}
+Dialogue: 0,0:02:40.34,0:02:41.45,ZH,,0,0,0,,水面完美的{\1c&H9AE9FF&}平衡{\r}
+Dialogue: 0,0:02:41.45,0:02:41.55,Roma,,0,0,0,,suimen no kanpeki na kin{\1c&H9AE9FF&}kou{\r}
+Dialogue: 0,0:02:41.45,0:02:41.55,JA,,0,0,0,,水面の完璧な均{\1c&H9AE9FF&}衡{\r}
+Dialogue: 0,0:02:41.45,0:02:41.55,ZH,,0,0,0,,水面完美的{\1c&H9AE9FF&}平衡{\r}
+Dialogue: 0,0:02:41.55,0:02:42.32,Roma,,0,0,0,,{\1c&H9AE9FF&}ei{\r}en no nakaba tsukisasu
+Dialogue: 0,0:02:41.55,0:02:42.32,JA,,0,0,0,,{\1c&H9AE9FF&}永{\r}遠の半ば突き刺す
+Dialogue: 0,0:02:41.55,0:02:42.32,ZH,,0,0,0,,在{\1c&H9AE9FF&}永恒的{\r}半途刺入
+Dialogue: 0,0:02:42.32,0:02:42.63,Roma,,0,0,0,,ei{\1c&H9AE9FF&}en{\r} no nakaba tsukisasu
+Dialogue: 0,0:02:42.32,0:02:42.63,JA,,0,0,0,,永{\1c&H9AE9FF&}遠{\r}の半ば突き刺す
+Dialogue: 0,0:02:42.32,0:02:42.63,ZH,,0,0,0,,在{\1c&H9AE9FF&}永恒的{\r}半途刺入
+Dialogue: 0,0:02:42.63,0:02:43.75,Roma,,0,0,0,,eien {\1c&H9AE9FF&}no{\r} nakaba tsukisasu
+Dialogue: 0,0:02:42.63,0:02:43.75,JA,,0,0,0,,永遠{\1c&H9AE9FF&}の{\r}半ば突き刺す
+Dialogue: 0,0:02:42.63,0:02:43.75,ZH,,0,0,0,,在{\1c&H9AE9FF&}永恒的{\r}半途刺入
+Dialogue: 0,0:02:43.75,0:02:44.10,Roma,,0,0,0,,eien no {\1c&H9AE9FF&}naka{\r}ba tsukisasu
+Dialogue: 0,0:02:43.75,0:02:44.10,JA,,0,0,0,,永遠の{\1c&H9AE9FF&}半{\r}ば突き刺す
+Dialogue: 0,0:02:43.75,0:02:44.10,ZH,,0,0,0,,{\1c&H9AE9FF&}在{\r}永恒的{\1c&H9AE9FF&}半途{\r}刺入
+Dialogue: 0,0:02:44.10,0:02:44.40,Roma,,0,0,0,,eien no naka{\1c&H9AE9FF&}ba{\r} tsukisasu
+Dialogue: 0,0:02:44.10,0:02:44.40,JA,,0,0,0,,永遠の半{\1c&H9AE9FF&}ば{\r}突き刺す
+Dialogue: 0,0:02:44.10,0:02:44.40,ZH,,0,0,0,,{\1c&H9AE9FF&}在{\r}永恒的{\1c&H9AE9FF&}半途{\r}刺入
+Dialogue: 0,0:02:44.40,0:02:44.95,Roma,,0,0,0,,eien no nakaba {\1c&H9AE9FF&}tsu{\r}kisasu
+Dialogue: 0,0:02:44.40,0:02:44.95,JA,,0,0,0,,永遠の半ば{\1c&H9AE9FF&}突{\r}き刺す
+Dialogue: 0,0:02:44.40,0:02:44.95,ZH,,0,0,0,,在永恒的半途{\1c&H9AE9FF&}刺入{\r}
+Dialogue: 0,0:02:44.95,0:02:45.20,Roma,,0,0,0,,eien no nakaba tsu{\1c&H9AE9FF&}ki{\r}sasu
+Dialogue: 0,0:02:44.95,0:02:45.20,JA,,0,0,0,,永遠の半ば突{\1c&H9AE9FF&}き{\r}刺す
+Dialogue: 0,0:02:44.95,0:02:45.20,ZH,,0,0,0,,在永恒的半途{\1c&H9AE9FF&}刺入{\r}
+Dialogue: 0,0:02:45.20,0:02:45.60,Roma,,0,0,0,,eien no nakaba tsuki{\1c&H9AE9FF&}sa{\r}su
+Dialogue: 0,0:02:45.20,0:02:45.60,JA,,0,0,0,,永遠の半ば突き{\1c&H9AE9FF&}刺{\r}す
+Dialogue: 0,0:02:45.20,0:02:45.60,ZH,,0,0,0,,在永恒的半途{\1c&H9AE9FF&}刺入{\r}
+Dialogue: 0,0:02:45.60,0:02:46.21,Roma,,0,0,0,,eien no nakaba tsukisa{\1c&H9AE9FF&}su{\r}
+Dialogue: 0,0:02:45.60,0:02:46.21,JA,,0,0,0,,永遠の半ば突き刺{\1c&H9AE9FF&}す{\r}
+Dialogue: 0,0:02:45.60,0:02:46.21,ZH,,0,0,0,,在永恒的半途{\1c&H9AE9FF&}刺入{\r}
+Dialogue: 0,0:02:46.21,0:02:47.63,Roma,,0,0,0,,{\1c&H9AE9FF&}shizuku{\r} yurameku
+Dialogue: 0,0:02:46.21,0:02:47.63,JA,,0,0,0,,{\1c&H9AE9FF&}雫{\r}揺らめく
+Dialogue: 0,0:02:46.21,0:02:47.63,ZH,,0,0,0,,{\1c&H9AE9FF&}水滴{\r}轻轻摇晃
+Dialogue: 0,0:02:47.63,0:02:47.92,Roma,,0,0,0,,shizuku {\1c&H9AE9FF&}yu{\r}rameku
+Dialogue: 0,0:02:47.63,0:02:47.92,JA,,0,0,0,,雫{\1c&H9AE9FF&}揺{\r}らめく
+Dialogue: 0,0:02:47.63,0:02:47.92,ZH,,0,0,0,,水滴{\1c&H9AE9FF&}轻轻摇晃{\r}
+Dialogue: 0,0:02:47.92,0:02:48.19,Roma,,0,0,0,,shizuku yu{\1c&H9AE9FF&}ra{\r}meku
+Dialogue: 0,0:02:47.92,0:02:48.19,JA,,0,0,0,,雫揺{\1c&H9AE9FF&}ら{\r}めく
+Dialogue: 0,0:02:47.92,0:02:48.19,ZH,,0,0,0,,水滴{\1c&H9AE9FF&}轻轻摇晃{\r}
+Dialogue: 0,0:02:48.19,0:02:48.55,Roma,,0,0,0,,shizuku yura{\1c&H9AE9FF&}me{\r}ku
+Dialogue: 0,0:02:48.19,0:02:48.55,JA,,0,0,0,,雫揺ら{\1c&H9AE9FF&}め{\r}く
+Dialogue: 0,0:02:48.19,0:02:48.55,ZH,,0,0,0,,水滴{\1c&H9AE9FF&}轻轻摇晃{\r}
+Dialogue: 0,0:02:48.55,0:02:48.68,Roma,,0,0,0,,shizuku yurame{\1c&H9AE9FF&}ku{\r}
+Dialogue: 0,0:02:48.55,0:02:48.68,JA,,0,0,0,,雫揺らめ{\1c&H9AE9FF&}く{\r}
+Dialogue: 0,0:02:48.55,0:02:48.68,ZH,,0,0,0,,水滴{\1c&H9AE9FF&}轻轻摇晃{\r}
+Dialogue: 0,0:02:48.68,0:02:51.74,RomaDay,,0,0,0,,shizuku yurame{\1c&H605700&}ku{\r}
+Dialogue: 0,0:02:48.68,0:02:51.74,JADay,,0,0,0,,雫揺らめ{\1c&H605700&}く{\r}
+Dialogue: 0,0:02:48.68,0:02:51.74,ZHDay,,0,0,0,,水滴{\1c&H605700&}轻轻摇晃{\r}
+Dialogue: 0,0:03:09.56,0:03:09.64,Roma,,0,0,0,,{\1c&H9AE9FF&}ma{\r}i agaru
+Dialogue: 0,0:03:09.56,0:03:09.64,JA,,0,0,0,,{\1c&H9AE9FF&}舞{\r}い上がる
+Dialogue: 0,0:03:09.56,0:03:09.64,ZH,,0,0,0,,{\1c&H9AE9FF&}盘旋{\r}而起
+Dialogue: 0,0:03:09.64,0:03:10.06,Roma,,0,0,0,,{\1c&H9AE9FF&}ma{\r}i agaru
+Dialogue: 0,0:03:09.64,0:03:10.06,JA,,0,0,0,,{\1c&H9AE9FF&}舞{\r}い上がる
+Dialogue: 0,0:03:09.64,0:03:10.06,ZH,,0,0,0,,{\1c&H9AE9FF&}盘旋{\r}而起
+Dialogue: 0,0:03:10.06,0:03:10.36,Roma,,0,0,0,,ma{\1c&H9AE9FF&}i{\r} agaru
+Dialogue: 0,0:03:10.06,0:03:10.36,JA,,0,0,0,,舞{\1c&H9AE9FF&}い{\r}上がる
+Dialogue: 0,0:03:10.06,0:03:10.36,ZH,,0,0,0,,{\1c&H9AE9FF&}盘旋{\r}而起
+Dialogue: 0,0:03:10.36,0:03:12.11,Roma,,0,0,0,,mai {\1c&H9AE9FF&}a{\r}garu
+Dialogue: 0,0:03:10.36,0:03:12.11,JA,,0,0,0,,舞い{\1c&H9AE9FF&}上{\r}がる
+Dialogue: 0,0:03:10.36,0:03:12.11,ZH,,0,0,0,,盘旋{\1c&H9AE9FF&}而起{\r}
+Dialogue: 0,0:03:12.11,0:03:12.49,Roma,,0,0,0,,mai a{\1c&H9AE9FF&}ga{\r}ru
+Dialogue: 0,0:03:12.11,0:03:12.49,JA,,0,0,0,,舞い上{\1c&H9AE9FF&}が{\r}る
+Dialogue: 0,0:03:12.11,0:03:12.49,ZH,,0,0,0,,盘旋{\1c&H9AE9FF&}而起{\r}
+Dialogue: 0,0:03:12.49,0:03:14.75,Roma,,0,0,0,,mai aga{\1c&H9AE9FF&}ru{\r}
+Dialogue: 0,0:03:12.49,0:03:14.75,JA,,0,0,0,,舞い上が{\1c&H9AE9FF&}る{\r}
+Dialogue: 0,0:03:12.49,0:03:14.75,ZH,,0,0,0,,盘旋{\1c&H9AE9FF&}而起{\r}
+Dialogue: 0,0:03:14.75,0:03:16.10,Roma,,0,0,0,,{\1c&H9AE9FF&}kaze{\r} ga watashi no koe o saratta toki
+Dialogue: 0,0:03:14.75,0:03:16.10,JA,,0,0,0,,{\1c&H9AE9FF&}風{\r}が私の声を攫った時
+Dialogue: 0,0:03:14.75,0:03:16.10,ZH,,0,0,0,,当{\1c&H9AE9FF&}风{\r}夺走我的声音
+Dialogue: 0,0:03:16.10,0:03:16.42,Roma,,0,0,0,,kaze {\1c&H9AE9FF&}ga{\r} watashi no koe o saratta toki
+Dialogue: 0,0:03:16.10,0:03:16.42,JA,,0,0,0,,風{\1c&H9AE9FF&}が{\r}私の声を攫った時
+Dialogue: 0,0:03:16.10,0:03:16.42,ZH,,0,0,0,,当{\1c&H9AE9FF&}风{\r}夺走我的声音
+Dialogue: 0,0:03:16.42,0:03:17.10,Roma,,0,0,0,,kaze ga {\1c&H9AE9FF&}watashi{\r} no koe o saratta toki
+Dialogue: 0,0:03:16.42,0:03:17.10,JA,,0,0,0,,風が{\1c&H9AE9FF&}私{\r}の声を攫った時
+Dialogue: 0,0:03:16.42,0:03:17.10,ZH,,0,0,0,,当风夺走{\1c&H9AE9FF&}我的{\r}声音
+Dialogue: 0,0:03:17.10,0:03:17.32,Roma,,0,0,0,,kaze ga watashi {\1c&H9AE9FF&}no{\r} koe o saratta toki
+Dialogue: 0,0:03:17.10,0:03:17.32,JA,,0,0,0,,風が私{\1c&H9AE9FF&}の{\r}声を攫った時
+Dialogue: 0,0:03:17.10,0:03:17.32,ZH,,0,0,0,,当风夺走{\1c&H9AE9FF&}我的{\r}声音
+Dialogue: 0,0:03:17.32,0:03:18.10,Roma,,0,0,0,,kaze ga watashi no {\1c&H9AE9FF&}koe{\r} o saratta toki
+Dialogue: 0,0:03:17.32,0:03:18.10,JA,,0,0,0,,風が私の{\1c&H9AE9FF&}声{\r}を攫った時
+Dialogue: 0,0:03:17.32,0:03:18.10,ZH,,0,0,0,,当风夺走我的{\1c&H9AE9FF&}声音{\r}
+Dialogue: 0,0:03:18.10,0:03:18.38,Roma,,0,0,0,,kaze ga watashi no koe {\1c&H9AE9FF&}o{\r} saratta toki
+Dialogue: 0,0:03:18.10,0:03:18.38,JA,,0,0,0,,風が私の声{\1c&H9AE9FF&}を{\r}攫った時
+Dialogue: 0,0:03:18.10,0:03:18.38,ZH,,0,0,0,,当风夺走我的{\1c&H9AE9FF&}声音{\r}
+Dialogue: 0,0:03:18.38,0:03:19.27,Roma,,0,0,0,,kaze ga watashi no koe o {\1c&H9AE9FF&}sara{\r}tta toki
+Dialogue: 0,0:03:18.38,0:03:19.27,JA,,0,0,0,,風が私の声を{\1c&H9AE9FF&}攫{\r}った時
+Dialogue: 0,0:03:18.38,0:03:19.27,ZH,,0,0,0,,当风{\1c&H9AE9FF&}夺走{\r}我的声音
+Dialogue: 0,0:03:19.27,0:03:19.39,Roma,,0,0,0,,kaze ga watashi no koe o sara{\1c&H9AE9FF&}t{\r}ta toki
+Dialogue: 0,0:03:19.27,0:03:19.39,JA,,0,0,0,,風が私の声を攫{\1c&H9AE9FF&}っ{\r}た時
+Dialogue: 0,0:03:19.27,0:03:19.39,ZH,,0,0,0,,当风{\1c&H9AE9FF&}夺走{\r}我的声音
+Dialogue: 0,0:03:19.39,0:03:19.70,Roma,,0,0,0,,kaze ga watashi no koe o sarat{\1c&H9AE9FF&}ta{\r} toki
+Dialogue: 0,0:03:19.39,0:03:19.70,JA,,0,0,0,,風が私の声を攫っ{\1c&H9AE9FF&}た{\r}時
+Dialogue: 0,0:03:19.39,0:03:19.70,ZH,,0,0,0,,当风{\1c&H9AE9FF&}夺走{\r}我的声音
+Dialogue: 0,0:03:19.70,0:03:20.54,Roma,,0,0,0,,kaze ga watashi no koe o saratta {\1c&H9AE9FF&}toki{\r}
+Dialogue: 0,0:03:19.70,0:03:20.54,JA,,0,0,0,,風が私の声を攫った{\1c&H9AE9FF&}時{\r}
+Dialogue: 0,0:03:19.70,0:03:20.54,ZH,,0,0,0,,{\1c&H9AE9FF&}当{\r}风夺走我的声音
+Dialogue: 0,0:03:20.54,0:03:21.58,Roma,,0,0,0,,{\1c&H9AE9FF&}suko{\r}shi demo mayowanai you ni
+Dialogue: 0,0:03:20.54,0:03:21.58,JA,,0,0,0,,{\1c&H9AE9FF&}少{\r}しでも迷わないように
+Dialogue: 0,0:03:20.54,0:03:21.58,ZH,,0,0,0,,只盼{\1c&H9AE9FF&}能少几分{\r}迷惘
+Dialogue: 0,0:03:21.58,0:03:22.09,Roma,,0,0,0,,suko{\1c&H9AE9FF&}shi{\r} demo mayowanai you ni
+Dialogue: 0,0:03:21.58,0:03:22.09,JA,,0,0,0,,少{\1c&H9AE9FF&}し{\r}でも迷わないように
+Dialogue: 0,0:03:21.58,0:03:22.09,ZH,,0,0,0,,只盼{\1c&H9AE9FF&}能少几分{\r}迷惘
+Dialogue: 0,0:03:22.09,0:03:22.61,Roma,,0,0,0,,sukoshi {\1c&H9AE9FF&}de{\r}mo mayowanai you ni
+Dialogue: 0,0:03:22.09,0:03:22.61,JA,,0,0,0,,少し{\1c&H9AE9FF&}で{\r}も迷わないように
+Dialogue: 0,0:03:22.09,0:03:22.61,ZH,,0,0,0,,只盼{\1c&H9AE9FF&}能少几分{\r}迷惘
+Dialogue: 0,0:03:22.61,0:03:23.67,Roma,,0,0,0,,sukoshi de{\1c&H9AE9FF&}mo{\r} mayowanai you ni
+Dialogue: 0,0:03:22.61,0:03:23.67,JA,,0,0,0,,少しで{\1c&H9AE9FF&}も{\r}迷わないように
+Dialogue: 0,0:03:22.61,0:03:23.67,ZH,,0,0,0,,只盼{\1c&H9AE9FF&}能少几分{\r}迷惘
+Dialogue: 0,0:03:23.67,0:03:24.37,Roma,,0,0,0,,sukoshi demo {\1c&H9AE9FF&}mayo{\r}wanai you ni
+Dialogue: 0,0:03:23.67,0:03:24.37,JA,,0,0,0,,少しでも{\1c&H9AE9FF&}迷{\r}わないように
+Dialogue: 0,0:03:23.67,0:03:24.37,ZH,,0,0,0,,只盼能少几分{\1c&H9AE9FF&}迷惘{\r}
+Dialogue: 0,0:03:24.37,0:03:24.85,Roma,,0,0,0,,sukoshi demo mayo{\1c&H9AE9FF&}wa{\r}nai you ni
+Dialogue: 0,0:03:24.37,0:03:24.85,JA,,0,0,0,,少しでも迷{\1c&H9AE9FF&}わ{\r}ないように
+Dialogue: 0,0:03:24.37,0:03:24.85,ZH,,0,0,0,,只盼能少几分{\1c&H9AE9FF&}迷惘{\r}
+Dialogue: 0,0:03:24.85,0:03:25.33,Roma,,0,0,0,,sukoshi demo mayowa{\1c&H9AE9FF&}na{\r}i you ni
+Dialogue: 0,0:03:24.85,0:03:25.33,JA,,0,0,0,,少しでも迷わ{\1c&H9AE9FF&}な{\r}いように
+Dialogue: 0,0:03:24.85,0:03:25.33,ZH,,0,0,0,,只盼能少几分{\1c&H9AE9FF&}迷惘{\r}
+Dialogue: 0,0:03:25.33,0:03:25.40,Roma,,0,0,0,,sukoshi demo mayowana{\1c&H9AE9FF&}i{\r} you ni
+Dialogue: 0,0:03:25.33,0:03:25.40,JA,,0,0,0,,少しでも迷わな{\1c&H9AE9FF&}い{\r}ように
+Dialogue: 0,0:03:25.33,0:03:25.40,ZH,,0,0,0,,只盼能少几分{\1c&H9AE9FF&}迷惘{\r}
+Dialogue: 0,0:03:25.40,0:03:26.08,Roma,,0,0,0,,sukoshi demo mayowanai {\1c&H9AE9FF&}you{\r} ni
+Dialogue: 0,0:03:25.40,0:03:26.08,JA,,0,0,0,,少しでも迷わない{\1c&H9AE9FF&}よう{\r}に
+Dialogue: 0,0:03:25.40,0:03:26.08,ZH,,0,0,0,,{\1c&H9AE9FF&}只盼{\r}能少几分迷惘
+Dialogue: 0,0:03:26.08,0:03:26.85,Roma,,0,0,0,,sukoshi demo mayowanai you {\1c&H9AE9FF&}ni{\r}
+Dialogue: 0,0:03:26.08,0:03:26.85,JA,,0,0,0,,少しでも迷わないよう{\1c&H9AE9FF&}に{\r}
+Dialogue: 0,0:03:26.08,0:03:26.85,ZH,,0,0,0,,{\1c&H9AE9FF&}只盼{\r}能少几分迷惘
+Dialogue: 0,0:03:27.02,0:03:27.58,RomaDay,,0,0,0,,{\1c&H605700&}uta{\r}ni kaete iku
+Dialogue: 0,0:03:27.02,0:03:27.58,JADay,,0,0,0,,{\1c&H605700&}歌{\r}に変えていく
+Dialogue: 0,0:03:27.02,0:03:27.58,ZHDay,,0,0,0,,渐渐化作{\1c&H605700&}歌{\r}
+Dialogue: 0,0:03:27.58,0:03:28.08,RomaDay,,0,0,0,,uta{\1c&H605700&}ni{\r} kaete iku
+Dialogue: 0,0:03:27.58,0:03:28.08,JADay,,0,0,0,,歌{\1c&H605700&}に{\r}変えていく
+Dialogue: 0,0:03:27.58,0:03:28.08,ZHDay,,0,0,0,,渐渐化作{\1c&H605700&}歌{\r}
+Dialogue: 0,0:03:28.08,0:03:28.92,RomaDay,,0,0,0,,utani {\1c&H605700&}ka{\r}ete iku
+Dialogue: 0,0:03:28.08,0:03:28.92,JADay,,0,0,0,,歌に{\1c&H605700&}変{\r}えていく
+Dialogue: 0,0:03:28.08,0:03:28.92,ZHDay,,0,0,0,,渐渐{\1c&H605700&}化作{\r}歌
+Dialogue: 0,0:03:28.92,0:03:29.14,RomaDay,,0,0,0,,utani ka{\1c&H605700&}e{\r}te iku
+Dialogue: 0,0:03:28.92,0:03:29.14,JADay,,0,0,0,,歌に変{\1c&H605700&}え{\r}ていく
+Dialogue: 0,0:03:28.92,0:03:29.14,ZHDay,,0,0,0,,渐渐{\1c&H605700&}化作{\r}歌
+Dialogue: 0,0:03:29.14,0:03:29.62,RomaDay,,0,0,0,,utani kae{\1c&H605700&}te{\r} iku
+Dialogue: 0,0:03:29.14,0:03:29.62,JADay,,0,0,0,,歌に変え{\1c&H605700&}て{\r}いく
+Dialogue: 0,0:03:29.14,0:03:29.62,ZHDay,,0,0,0,,渐渐{\1c&H605700&}化作{\r}歌
+Dialogue: 0,0:03:29.62,0:03:30.16,RomaDay,,0,0,0,,utani kaete {\1c&H605700&}i{\r}ku
+Dialogue: 0,0:03:29.62,0:03:30.16,JADay,,0,0,0,,歌に変えて{\1c&H605700&}い{\r}く
+Dialogue: 0,0:03:29.62,0:03:30.16,ZHDay,,0,0,0,,{\1c&H605700&}渐渐{\r}化作歌
+Dialogue: 0,0:03:30.16,0:03:30.51,RomaDay,,0,0,0,,utani kaete iku
+Dialogue: 0,0:03:30.16,0:03:30.51,JADay,,0,0,0,,歌に変えていく
+Dialogue: 0,0:03:30.16,0:03:30.51,ZHDay,,0,0,0,,渐渐化作歌
+Dialogue: 0,0:03:30.51,0:03:31.18,RomaDay,,0,0,0,,utani kaete i{\1c&H605700&}ku{\r}
+Dialogue: 0,0:03:30.51,0:03:31.18,JADay,,0,0,0,,歌に変えてい{\1c&H605700&}く{\r}
+Dialogue: 0,0:03:30.51,0:03:31.18,ZHDay,,0,0,0,,{\1c&H605700&}渐渐{\r}化作歌
+Dialogue: 0,0:03:31.18,0:03:32.10,RomaDay,,0,0,0,,{\1c&H605700&}yuu{\r}dachi ga
+Dialogue: 0,0:03:31.18,0:03:32.10,JADay,,0,0,0,,{\1c&H605700&}夕{\r}立が
+Dialogue: 0,0:03:31.18,0:03:32.10,ZHDay,,0,0,0,,{\1c&H605700&}骤雨{\r}
+Dialogue: 0,0:03:32.10,0:03:35.27,RomaDay,,0,0,0,,yuu{\1c&H605700&}dachi{\r} ga
+Dialogue: 0,0:03:32.10,0:03:35.27,JADay,,0,0,0,,夕{\1c&H605700&}立{\r}が
+Dialogue: 0,0:03:32.10,0:03:35.27,ZHDay,,0,0,0,,{\1c&H605700&}骤雨{\r}
+Dialogue: 0,0:03:35.27,0:03:35.40,RomaDay,,0,0,0,,yuudachi ga
+Dialogue: 0,0:03:35.27,0:03:35.40,JADay,,0,0,0,,夕立が
+Dialogue: 0,0:03:35.27,0:03:35.40,ZHDay,,0,0,0,,骤雨
+Dialogue: 0,0:03:35.40,0:03:36.75,RomaDay,,0,0,0,,yuudachi {\1c&H605700&}ga{\r}
+Dialogue: 0,0:03:35.40,0:03:36.75,JADay,,0,0,0,,夕立{\1c&H605700&}が{\r}
+Dialogue: 0,0:03:35.40,0:03:36.75,ZHDay,,0,0,0,,{\1c&H605700&}骤雨{\r}
+Dialogue: 0,0:03:36.75,0:03:36.77,RomaDay,,0,0,0,,yuudachi {\1c&H605700&}ga{\r}
+Dialogue: 0,0:03:36.75,0:03:36.77,JADay,,0,0,0,,夕立{\1c&H605700&}が{\r}
+Dialogue: 0,0:03:36.75,0:03:36.77,ZHDay,,0,0,0,,{\1c&H605700&}骤雨{\r}
+Dialogue: 0,0:03:36.77,0:03:37.13,RomaDay,,0,0,0,,{\1c&H605700&}na{\r}zukerareta sekai o hagashita toki
+Dialogue: 0,0:03:36.77,0:03:37.13,JADay,,0,0,0,,{\1c&H605700&}名{\r}づけられた世界を剥がした時
+Dialogue: 0,0:03:36.77,0:03:37.13,ZHDay,,0,0,0,,将{\1c&H605700&}有了名字的{\r}世界剥落的那一刻
+Dialogue: 0,0:03:37.13,0:03:37.75,RomaDay,,0,0,0,,na{\1c&H605700&}zu{\r}kerareta sekai o hagashita toki
+Dialogue: 0,0:03:37.13,0:03:37.75,JADay,,0,0,0,,名{\1c&H605700&}づ{\r}けられた世界を剥がした時
+Dialogue: 0,0:03:37.13,0:03:37.75,ZHDay,,0,0,0,,将{\1c&H605700&}有了名字的{\r}世界剥落的那一刻
+Dialogue: 0,0:03:37.75,0:03:38.13,RomaDay,,0,0,0,,nazukerareta sekai o hagashita toki
+Dialogue: 0,0:03:37.75,0:03:38.13,JADay,,0,0,0,,名づけられた世界を剥がした時
+Dialogue: 0,0:03:37.75,0:03:38.13,ZHDay,,0,0,0,,将有了名字的世界剥落的那一刻
+Dialogue: 0,0:03:38.13,0:03:38.35,RomaDay,,0,0,0,,nazu{\1c&H605700&}ke{\r}rareta sekai o hagashita toki
+Dialogue: 0,0:03:38.13,0:03:38.35,JADay,,0,0,0,,名づ{\1c&H605700&}け{\r}られた世界を剥がした時
+Dialogue: 0,0:03:38.13,0:03:38.35,ZHDay,,0,0,0,,将{\1c&H605700&}有了名字的{\r}世界剥落的那一刻
+Dialogue: 0,0:03:38.35,0:03:38.63,RomaDay,,0,0,0,,nazuke{\1c&H605700&}ra{\r}reta sekai o hagashita toki
+Dialogue: 0,0:03:38.35,0:03:38.63,JADay,,0,0,0,,名づけ{\1c&H605700&}ら{\r}れた世界を剥がした時
+Dialogue: 0,0:03:38.35,0:03:38.63,ZHDay,,0,0,0,,将{\1c&H605700&}有了名字的{\r}世界剥落的那一刻
+Dialogue: 0,0:03:38.63,0:03:38.77,RomaDay,,0,0,0,,nazukera{\1c&H605700&}re{\r}ta sekai o hagashita toki
+Dialogue: 0,0:03:38.63,0:03:38.77,JADay,,0,0,0,,名づけら{\1c&H605700&}れ{\r}た世界を剥がした時
+Dialogue: 0,0:03:38.63,0:03:38.77,ZHDay,,0,0,0,,将{\1c&H605700&}有了名字的{\r}世界剥落的那一刻
+Dialogue: 0,0:03:38.77,0:03:38.99,RomaDay,,0,0,0,,nazukerare{\1c&H605700&}ta{\r} sekai o hagashita toki
+Dialogue: 0,0:03:38.77,0:03:38.99,JADay,,0,0,0,,名づけられ{\1c&H605700&}た{\r}世界を剥がした時
+Dialogue: 0,0:03:38.77,0:03:38.99,ZHDay,,0,0,0,,将{\1c&H605700&}有了名字的{\r}世界剥落的那一刻
+Dialogue: 0,0:03:38.99,0:03:39.23,RomaDay,,0,0,0,,nazukerareta {\1c&H605700&}se{\r}kai o hagashita toki
+Dialogue: 0,0:03:38.99,0:03:39.23,JADay,,0,0,0,,名づけられた{\1c&H605700&}世{\r}界を剥がした時
+Dialogue: 0,0:03:38.99,0:03:39.23,ZHDay,,0,0,0,,将有了名字的{\1c&H605700&}世界{\r}剥落的那一刻
+Dialogue: 0,0:03:39.23,0:03:40.06,RomaDay,,0,0,0,,nazukerareta se{\1c&H605700&}kai{\r} o hagashita toki
+Dialogue: 0,0:03:39.23,0:03:40.06,JADay,,0,0,0,,名づけられた世{\1c&H605700&}界{\r}を剥がした時
+Dialogue: 0,0:03:39.23,0:03:40.06,ZHDay,,0,0,0,,将有了名字的{\1c&H605700&}世界{\r}剥落的那一刻
+Dialogue: 0,0:03:40.06,0:03:40.30,RomaDay,,0,0,0,,nazukerareta sekai {\1c&H605700&}o{\r} hagashita toki
+Dialogue: 0,0:03:40.06,0:03:40.30,JADay,,0,0,0,,名づけられた世界{\1c&H605700&}を{\r}剥がした時
+Dialogue: 0,0:03:40.06,0:03:40.30,ZHDay,,0,0,0,,{\1c&H605700&}将{\r}有了名字的世界剥落的那一刻
+Dialogue: 0,0:03:40.30,0:03:40.72,RomaDay,,0,0,0,,nazukerareta sekai o {\1c&H605700&}ha{\r}gashita toki
+Dialogue: 0,0:03:40.30,0:03:40.72,JADay,,0,0,0,,名づけられた世界を{\1c&H605700&}剥{\r}がした時
+Dialogue: 0,0:03:40.30,0:03:40.72,ZHDay,,0,0,0,,将有了名字的世界{\1c&H605700&}剥落的{\r}那一刻
+Dialogue: 0,0:03:40.72,0:03:41.10,RomaDay,,0,0,0,,nazukerareta sekai o ha{\1c&H605700&}ga{\r}shita toki
+Dialogue: 0,0:03:40.72,0:03:41.10,JADay,,0,0,0,,名づけられた世界を剥{\1c&H605700&}が{\r}した時
+Dialogue: 0,0:03:40.72,0:03:41.10,ZHDay,,0,0,0,,将有了名字的世界{\1c&H605700&}剥落的{\r}那一刻
+Dialogue: 0,0:03:41.10,0:03:41.31,RomaDay,,0,0,0,,nazukerareta sekai o haga{\1c&H605700&}shi{\r}ta toki
+Dialogue: 0,0:03:41.10,0:03:41.31,JADay,,0,0,0,,名づけられた世界を剥が{\1c&H605700&}し{\r}た時
+Dialogue: 0,0:03:41.10,0:03:41.31,ZHDay,,0,0,0,,将有了名字的世界{\1c&H605700&}剥落的{\r}那一刻
+Dialogue: 0,0:03:41.31,0:03:41.38,RomaDay,,0,0,0,,nazukerareta sekai o hagashi{\1c&H605700&}ta{\r} toki
+Dialogue: 0,0:03:41.31,0:03:41.38,JADay,,0,0,0,,名づけられた世界を剥がし{\1c&H605700&}た{\r}時
+Dialogue: 0,0:03:41.31,0:03:41.38,ZHDay,,0,0,0,,将有了名字的世界{\1c&H605700&}剥落的{\r}那一刻
+Dialogue: 0,0:03:41.38,0:03:42.47,RomaDay,,0,0,0,,nazukerareta sekai o hagashita {\1c&H605700&}toki{\r}
+Dialogue: 0,0:03:41.38,0:03:42.47,JADay,,0,0,0,,名づけられた世界を剥がした{\1c&H605700&}時{\r}
+Dialogue: 0,0:03:41.38,0:03:42.47,ZHDay,,0,0,0,,将有了名字的世界剥落的{\1c&H605700&}那一刻{\r}
+Dialogue: 0,0:03:42.47,0:03:42.91,RomaDay,,0,0,0,,{\1c&H605700&}so{\r}re wa nami no you ni
+Dialogue: 0,0:03:42.47,0:03:42.91,JADay,,0,0,0,,{\1c&H605700&}そ{\r}れは波のように
+Dialogue: 0,0:03:42.47,0:03:42.91,ZHDay,,0,0,0,,{\1c&H605700&}它{\r}就像波浪一样
+Dialogue: 0,0:03:42.91,0:03:43.17,RomaDay,,0,0,0,,so{\1c&H605700&}re{\r} wa nami no you ni
+Dialogue: 0,0:03:42.91,0:03:43.17,JADay,,0,0,0,,そ{\1c&H605700&}れ{\r}は波のように
+Dialogue: 0,0:03:42.91,0:03:43.17,ZHDay,,0,0,0,,{\1c&H605700&}它{\r}就像波浪一样
+Dialogue: 0,0:03:43.17,0:03:43.53,RomaDay,,0,0,0,,sore {\1c&H605700&}wa{\r} nami no you ni
+Dialogue: 0,0:03:43.17,0:03:43.53,JADay,,0,0,0,,それ{\1c&H605700&}は{\r}波のように
+Dialogue: 0,0:03:43.17,0:03:43.53,ZHDay,,0,0,0,,{\1c&H605700&}它{\r}就像波浪一样
+Dialogue: 0,0:03:43.53,0:03:46.62,RomaDay,,0,0,0,,sore wa {\1c&H605700&}nami{\r} no you ni
+Dialogue: 0,0:03:43.53,0:03:46.62,JADay,,0,0,0,,それは{\1c&H605700&}波{\r}のように
+Dialogue: 0,0:03:43.53,0:03:46.62,ZHDay,,0,0,0,,它就像{\1c&H605700&}波浪{\r}一样
+Dialogue: 0,0:03:46.62,0:03:47.28,RomaDay,,0,0,0,,sore wa nami {\1c&H605700&}no{\r} you ni
+Dialogue: 0,0:03:46.62,0:03:47.28,JADay,,0,0,0,,それは波{\1c&H605700&}の{\r}ように
+Dialogue: 0,0:03:46.62,0:03:47.28,ZHDay,,0,0,0,,它{\1c&H605700&}就像{\r}波浪{\1c&H605700&}一样{\r}
+Dialogue: 0,0:03:47.28,0:03:48.34,RomaDay,,0,0,0,,sore wa nami no {\1c&H605700&}you{\r} ni
+Dialogue: 0,0:03:47.28,0:03:48.34,JADay,,0,0,0,,それは波の{\1c&H605700&}よう{\r}に
+Dialogue: 0,0:03:47.28,0:03:48.34,ZHDay,,0,0,0,,它{\1c&H605700&}就像{\r}波浪{\1c&H605700&}一样{\r}
+Dialogue: 0,0:03:48.34,0:03:48.83,RomaDay,,0,0,0,,sore wa nami no you {\1c&H605700&}ni{\r}
+Dialogue: 0,0:03:48.34,0:03:48.83,JADay,,0,0,0,,それは波のよう{\1c&H605700&}に{\r}
+Dialogue: 0,0:03:48.34,0:03:48.83,ZHDay,,0,0,0,,它{\1c&H605700&}就像{\r}波浪{\1c&H605700&}一样{\r}
+Dialogue: 0,0:03:48.83,0:03:49.17,RomaDay,,0,0,0,,{\1c&H605700&}yubi{\r} nosukima o surinukete kiete shimau
+Dialogue: 0,0:03:48.83,0:03:49.17,JADay,,0,0,0,,{\1c&H605700&}指{\r}の隙間をすり抜けて消えてしまう…
+Dialogue: 0,0:03:48.83,0:03:49.17,ZHDay,,0,0,0,,穿过{\1c&H605700&}指缝{\r}，消失不见…
+Dialogue: 0,0:03:49.17,0:03:49.51,RomaDay,,0,0,0,,yubi {\1c&H605700&}no{\r}sukima o surinukete kiete shimau
+Dialogue: 0,0:03:49.17,0:03:49.51,JADay,,0,0,0,,指{\1c&H605700&}の{\r}隙間をすり抜けて消えてしまう…
+Dialogue: 0,0:03:49.17,0:03:49.51,ZHDay,,0,0,0,,穿过{\1c&H605700&}指缝{\r}，消失不见…
+Dialogue: 0,0:03:49.51,0:03:49.91,RomaDay,,0,0,0,,yubi no{\1c&H605700&}su{\r}kima o surinukete kiete shimau
+Dialogue: 0,0:03:49.51,0:03:49.91,JADay,,0,0,0,,指の{\1c&H605700&}隙{\r}間をすり抜けて消えてしまう…
+Dialogue: 0,0:03:49.51,0:03:49.91,ZHDay,,0,0,0,,穿过{\1c&H605700&}指缝{\r}，消失不见…
+Dialogue: 0,0:03:49.91,0:03:50.25,RomaDay,,0,0,0,,yubi nosu{\1c&H605700&}kima{\r} o surinukete kiete shimau
+Dialogue: 0,0:03:49.91,0:03:50.25,JADay,,0,0,0,,指の隙{\1c&H605700&}間{\r}をすり抜けて消えてしまう…
+Dialogue: 0,0:03:49.91,0:03:50.25,ZHDay,,0,0,0,,穿过{\1c&H605700&}指缝{\r}，消失不见…
+Dialogue: 0,0:03:50.25,0:03:50.49,RomaDay,,0,0,0,,yubi nosukima {\1c&H605700&}o{\r} surinukete kiete shimau
+Dialogue: 0,0:03:50.25,0:03:50.49,JADay,,0,0,0,,指の隙間{\1c&H605700&}を{\r}すり抜けて消えてしまう…
+Dialogue: 0,0:03:50.25,0:03:50.49,ZHDay,,0,0,0,,穿过{\1c&H605700&}指缝{\r}，消失不见…
+Dialogue: 0,0:03:50.49,0:03:50.89,RomaDay,,0,0,0,,yubi nosukima o {\1c&H605700&}su{\r}rinukete kiete shimau
+Dialogue: 0,0:03:50.49,0:03:50.89,JADay,,0,0,0,,指の隙間を{\1c&H605700&}す{\r}り抜けて消えてしまう…
+Dialogue: 0,0:03:50.49,0:03:50.89,ZHDay,,0,0,0,,{\1c&H605700&}穿过{\r}指缝，消失不见…
+Dialogue: 0,0:03:50.89,0:03:51.11,RomaDay,,0,0,0,,yubi nosukima o su{\1c&H605700&}ri{\r}nukete kiete shimau
+Dialogue: 0,0:03:50.89,0:03:51.11,JADay,,0,0,0,,指の隙間をす{\1c&H605700&}り{\r}抜けて消えてしまう…
+Dialogue: 0,0:03:50.89,0:03:51.11,ZHDay,,0,0,0,,{\1c&H605700&}穿过{\r}指缝，消失不见…
+Dialogue: 0,0:03:51.11,0:03:51.75,RomaDay,,0,0,0,,yubi nosukima o suri{\1c&H605700&}nu{\r}kete kiete shimau
+Dialogue: 0,0:03:51.11,0:03:51.75,JADay,,0,0,0,,指の隙間をすり{\1c&H605700&}抜{\r}けて消えてしまう…
+Dialogue: 0,0:03:51.11,0:03:51.75,ZHDay,,0,0,0,,{\1c&H605700&}穿过{\r}指缝，消失不见…
+Dialogue: 0,0:03:51.75,0:03:51.91,RomaDay,,0,0,0,,yubi nosukima o surinukete kiete shimau
+Dialogue: 0,0:03:51.75,0:03:51.91,JADay,,0,0,0,,指の隙間をすり抜けて消えてしまう…
+Dialogue: 0,0:03:51.75,0:03:51.91,ZHDay,,0,0,0,,穿过指缝，消失不见…
+Dialogue: 0,0:03:51.91,0:03:52.11,RomaDay,,0,0,0,,yubi nosukima o surinu{\1c&H605700&}ke{\r}te kiete shimau
+Dialogue: 0,0:03:51.91,0:03:52.11,JADay,,0,0,0,,指の隙間をすり抜{\1c&H605700&}け{\r}て消えてしまう…
+Dialogue: 0,0:03:51.91,0:03:52.11,ZHDay,,0,0,0,,{\1c&H605700&}穿过{\r}指缝，消失不见…
+Dialogue: 0,0:03:52.11,0:03:52.78,RomaDay,,0,0,0,,yubi nosukima o surinuke{\1c&H605700&}te{\r} kiete shimau
+Dialogue: 0,0:03:52.11,0:03:52.78,JADay,,0,0,0,,指の隙間をすり抜け{\1c&H605700&}て{\r}消えてしまう…
+Dialogue: 0,0:03:52.11,0:03:52.78,ZHDay,,0,0,0,,{\1c&H605700&}穿过{\r}指缝，消失不见…
+Dialogue: 0,0:03:52.78,0:03:53.08,RomaDay,,0,0,0,,yubi nosukima o surinukete {\1c&H605700&}ki{\r}ete shimau
+Dialogue: 0,0:03:52.78,0:03:53.08,JADay,,0,0,0,,指の隙間をすり抜けて{\1c&H605700&}消{\r}えてしまう…
+Dialogue: 0,0:03:52.78,0:03:53.08,ZHDay,,0,0,0,,穿过指缝，{\1c&H605700&}消失{\r}不见…
+Dialogue: 0,0:03:53.08,0:03:53.20,RomaDay,,0,0,0,,yubi nosukima o surinukete ki{\1c&H605700&}e{\r}te shimau
+Dialogue: 0,0:03:53.08,0:03:53.20,JADay,,0,0,0,,指の隙間をすり抜けて消{\1c&H605700&}え{\r}てしまう…
+Dialogue: 0,0:03:53.08,0:03:53.20,ZHDay,,0,0,0,,穿过指缝，{\1c&H605700&}消失{\r}不见…
+Dialogue: 0,0:03:53.20,0:03:53.98,RomaDay,,0,0,0,,yubi nosukima o surinukete kie{\1c&H605700&}te{\r} shimau
+Dialogue: 0,0:03:53.20,0:03:53.98,JADay,,0,0,0,,指の隙間をすり抜けて消え{\1c&H605700&}て{\r}しまう…
+Dialogue: 0,0:03:53.20,0:03:53.98,ZHDay,,0,0,0,,穿过指缝，{\1c&H605700&}消失{\r}不见…
+Dialogue: 0,0:03:53.98,0:03:54.12,RomaDay,,0,0,0,,yubi nosukima o surinukete kiete shimau
+Dialogue: 0,0:03:53.98,0:03:54.12,JADay,,0,0,0,,指の隙間をすり抜けて消えてしまう…
+Dialogue: 0,0:03:53.98,0:03:54.12,ZHDay,,0,0,0,,穿过指缝，消失不见…
+Dialogue: 0,0:03:54.12,0:03:54.36,RomaDay,,0,0,0,,yubi nosukima o surinukete kiete {\1c&H605700&}shi{\r}mau
+Dialogue: 0,0:03:54.12,0:03:54.36,JADay,,0,0,0,,指の隙間をすり抜けて消えて{\1c&H605700&}し{\r}まう…
+Dialogue: 0,0:03:54.12,0:03:54.36,ZHDay,,0,0,0,,穿过指缝，消失{\1c&H605700&}不见{\r}…
+Dialogue: 0,0:03:54.36,0:03:54.68,RomaDay,,0,0,0,,yubi nosukima o surinukete kiete shi{\1c&H605700&}ma{\r}u
+Dialogue: 0,0:03:54.36,0:03:54.68,JADay,,0,0,0,,指の隙間をすり抜けて消えてし{\1c&H605700&}ま{\r}う…
+Dialogue: 0,0:03:54.36,0:03:54.68,ZHDay,,0,0,0,,穿过指缝，消失{\1c&H605700&}不见{\r}…
+Dialogue: 0,0:03:54.68,0:03:57.01,RomaDay,,0,0,0,,yubi nosukima o surinukete kiete shima{\1c&H605700&}u{\r}
+Dialogue: 0,0:03:54.68,0:03:57.01,JADay,,0,0,0,,指の隙間をすり抜けて消えてしま{\1c&H605700&}う{\r}…
+Dialogue: 0,0:03:54.68,0:03:57.01,ZHDay,,0,0,0,,穿过指缝，消失{\1c&H605700&}不见{\r}…
+Dialogue: 0,0:03:57.01,0:03:57.23,RomaDay,,0,0,0,,yubi nosukima o surinukete kiete shima{\1c&H605700&}u{\r}
+Dialogue: 0,0:03:57.01,0:03:57.23,JADay,,0,0,0,,指の隙間をすり抜けて消えてしま{\1c&H605700&}う{\r}…
+Dialogue: 0,0:03:57.01,0:03:57.23,ZHDay,,0,0,0,,穿过指缝，消失{\1c&H605700&}不见{\r}…
+Dialogue: 0,0:04:14.90,0:04:14.91,Roma,,0,0,0,,{\1c&H9AE9FF&}ki{\r}ete shimau
+Dialogue: 0,0:04:14.90,0:04:14.91,JA,,0,0,0,,{\1c&H9AE9FF&}消{\r}えてしまう…
+Dialogue: 0,0:04:14.90,0:04:14.91,ZH,,0,0,0,,{\1c&H9AE9FF&}消失{\r}不见…
+Dialogue: 0,0:04:14.91,0:04:15.05,Roma,,0,0,0,,{\1c&H9AE9FF&}ki{\r}ete shimau
+Dialogue: 0,0:04:14.91,0:04:15.05,JA,,0,0,0,,{\1c&H9AE9FF&}消{\r}えてしまう…
+Dialogue: 0,0:04:14.91,0:04:15.05,ZH,,0,0,0,,{\1c&H9AE9FF&}消失{\r}不见…
+Dialogue: 0,0:04:15.05,0:04:15.40,Roma,,0,0,0,,ki{\1c&H9AE9FF&}e{\r}te shimau
+Dialogue: 0,0:04:15.05,0:04:15.40,JA,,0,0,0,,消{\1c&H9AE9FF&}え{\r}てしまう…
+Dialogue: 0,0:04:15.05,0:04:15.40,ZH,,0,0,0,,{\1c&H9AE9FF&}消失{\r}不见…
+Dialogue: 0,0:04:15.40,0:04:16.05,Roma,,0,0,0,,kie{\1c&H9AE9FF&}te{\r} shimau
+Dialogue: 0,0:04:15.40,0:04:16.05,JA,,0,0,0,,消え{\1c&H9AE9FF&}て{\r}しまう…
+Dialogue: 0,0:04:15.40,0:04:16.05,ZH,,0,0,0,,{\1c&H9AE9FF&}消失{\r}不见…
+Dialogue: 0,0:04:16.05,0:04:17.82,Roma,,0,0,0,,kiete {\1c&H9AE9FF&}shimau{\r}
+Dialogue: 0,0:04:16.05,0:04:17.82,JA,,0,0,0,,消えて{\1c&H9AE9FF&}しまう{\r}…
+Dialogue: 0,0:04:16.05,0:04:17.82,ZH,,0,0,0,,消失{\1c&H9AE9FF&}不见{\r}…

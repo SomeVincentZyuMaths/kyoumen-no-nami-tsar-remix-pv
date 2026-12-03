@@ -1,0 +1,47 @@
+# Local media, wherever it is placed. Do not ignore *.ts: it can be TypeScript source.
+*.[mM][pP]3
+*.[mM][pP]4
+*.[mM]4[aAvVsS]
+*.[aA][aA][cC]
+*.[fF][lL][aA][cC]
+*.[wW][aA][vV]
+*.[wW][aA][vV][eE]
+*.[oO][gG][gG]
+*.[oO][pP][uU][sS]
+*.[aA][iI][fF]
+*.[aA][iI][fF][fF]
+*.[wW][mM][aA]
+*.[mM][kK][vV]
+*.[mM][oO][vV]
+*.[wW][eE][bB][mM]
+*.[fF][lL][vV]
+*.[aA][vV][iI]
+*.[wW][mM][vV]
+*.[mM][pP][gG]
+*.[mM][pP][eE][gG]
+/video/*.[tT][sS]
+# Fetch receipts and rendered artwork are reproducible, not authored source.
+/music/*.info.json
+/video/*.info.json
+/pv/**/*.[jJ][pP][gG]
+/pv/**/*.[jJ][pP][eE][gG]
+/pv/**/*.[pP][nN][gG]
+/pv/**/*.[wW][eE][bB][pP]
+*.part
+*.yuv
+*.m4s.part
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local credentials and cookies must never ship with the public build scripts.
+.env
+.env.*
+!.env.example
+cookies.txt
+cookies.json

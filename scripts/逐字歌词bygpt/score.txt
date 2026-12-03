@@ -1,0 +1,38 @@
+# V2 original Chinese translation, in reading order | split into semantic spans.
+# After ; singing order: Chinese span (1 based), surface:reading[:KRC count[:Gemini count]].
+# Default counts are written character length, _ starts a romanized word. Groups are separated by /.
+沉眠的|手 ; 1 眠:nemu り:ri _の:no / 2 手:te
+被封存的|热意 ; 1 閉:to じ:ji 込:ko め:me ら:ra れ:re て:te い:i た:ta / 2 熱:netsu _が:ga
+在|水边 ; 2 水:mizu 際:giwa / 1 に:ni
+漂浮着的|那一抹|颜色 ; 1 漂:tadayo っ:t た:ta / 2 そ:so の:no / 3 色:iro
+忘了|去向 ; 2 行:i き:ki 先:saki _を:o / 1 忘:wasu れ:re て:te
+融进|每一天 ; 2 日:hi 々:bi _に:ni / 1 溶:to け:ke た:ta
+无数|微粒 ; 1 無:mu 数:suu _の:no / 2 粒:tsubu _が:ga
+承接|夜露的|器皿 ; 2 夜:yo 露:tsuyu / 1 受:u け:ke 止:to め:me る:ru / 3 器:utsuwa
+寻找|那一小片|缺落的|碎屑 ; 3 欠:ka け:ke た:ta / 2+4 一:hito:2 欠:ka 片:kera:2 / 1 探:saga し:shi て:te る:ru
+骤雨 ; 1 夕:yuu 立:dachi:2 _が:ga
+把|这个|有了名字的|世界 ; 3 名:na 付:zu け:ke ら:ra れ:re た:ta / 2+4 世:se 界:kai / 1 を:o
+剥落的|那一刻 ; 1 剥:ha が:ga し:shi た:ta / 2 時:toki:2
+它|就像|波浪|一样 ; 1 そ:so れ:re _は:wa / 3 波:nami / 2+4 の:no _よう:you:1 _に:ni
+穿过|指缝|，|消失 ; 2 指:yubi _の:no 隙:su 間:kima _を:o / 1 す:su り:ri 抜:nu け:ke て:te / 4 消:ki え:e て:te
+变换|形状|，|一次又一次 ; 2 形:katachi _を:o / 1 変:ka え:e / 4 繰:ku り:ri 返:kae す:su
+唯有|梦 ; 2 夢:yume / 1 だ:da け:ke _が:ga
+还牵系着|我 ; 2 私:watashi:3 _を:o / 1 繋:tsuna:2 い:i で:de い:i る:ru
+在|夜色深处|徘徊 ; 2 夜:yoru _の:no 中:naka / 1 を:o / 3 彷徨:samayo:2 っ:t て:te い:i る:ru
+是|流转的|季节|落下的东西 ; 2 移:utsu ろ:ro う:u / 3 季:ki 節:setsu _の:no / 1+4 忘:wasu れ:re 物:mono
+那些话语|，|思念着|某个人 ; 4 誰:dare か:ka _を:o / 3 思:omo う:u / 1 言:koto 葉:ba _は:wa
+却始终|没察觉|另一个人的|心意 ; 3 誰:dare か:ka _の:no / 4 想:omo い:i _に:ni / 2 気:ki 付:zu け:ke な:na い:i / 1 ま:ma ま:ma
+清澈|透亮 ; 1 透:su き:ki / 2 通:too る:ru
+如|镜|一般|平静 ; 2 鏡:kagami / 1+3 の:no _よう:you:1 _に:ni / 4 凪:na ぐ:gu
+水面|完美的|平衡 ; 1 水:sui 面:men _の:no / 2 完:kan 璧:peki _な:na / 3 均:kin 衡:kou
+在|永恒的|半途|刺入 ; 2 永:ei 遠:en _の:no / 1+3 半:naka ば:ba / 4 突:tsu き:ki 刺:sa す:su
+水滴|轻轻摇晃 ; 1 雫:shizuku / 2 揺:yu ら:ra め:me く:ku
+盘旋|而起 ; 1 舞:ma い:i / 2 上:a が:ga る:ru
+当|风|夺走|我的|声音 ; 2 風:kaze _が:ga / 4 私:watashi:3 _の:no / 5 声:koe _を:o / 3 攫:sara っ:t た:ta / 1 時:toki:2
+只盼|能少几分|迷惘 ; 2 少:suko し:shi _で:de も:mo / 3 迷:mayo わ:wa な:na い:i / 1 よう:you:1 _に:ni
+渐渐|化作|歌 ; 3 歌:uta:1:2 に:ni:1:0 / 2 変:ka え:e て:te / 1 い:i く:ku
+骤雨 ; 1 夕:yuu 立:dachi:2 _が:ga
+将|有了名字的|世界|剥落的|那一刻 ; 2 名:na づ:zu け:ke ら:ra れ:re た:ta / 3 世:se 界:kai / 1 を:o / 4 剥:ha が:ga し:shi た:ta / 5 時:toki:2
+它|就像|波浪|一样 ; 1 そ:so れ:re _は:wa / 3 波:nami / 2+4 の:no _よう:you:1 _に:ni
+穿过|指缝|，|消失|不见 ; 2 指:yubi _の:no 隙:su 間:kima _を:o / 1 す:su り:ri 抜:nu け:ke て:te / 4 消:ki え:e て:te / 5 し:shi ま:ma う:u
+消失|不见 ; 1 消:ki:0 え:e:0 て:te:0 / 2 しまう:shimau:0

@@ -1,0 +1,19 @@
+* text=auto
+
+# Basename patterns apply at every depth, including README.md and files under docs/.
+*.[mM][dD] text eol=lf linguist-language=Markdown linguist-detectable -linguist-documentation -linguist-generated -linguist-vendored
+*.[mM][aA][rR][kK][dD][oO][wW][nN] text eol=lf linguist-language=Markdown linguist-detectable -linguist-documentation -linguist-generated -linguist-vendored
+*.[mM][dD][oO][wW][nN] text eol=lf linguist-language=Markdown linguist-detectable -linguist-documentation -linguist-generated -linguist-vendored
+[rR][eE][aA][dD][mM][eE] text eol=lf linguist-language=Markdown linguist-detectable -linguist-documentation -linguist-generated -linguist-vendored
+
+*.py text eol=lf
+*.lrc text eol=lf
+*.srt text eol=lf
+*.frag text eol=lf linguist-language=GLSL
+*.vert text eol=lf linguist-language=GLSL
+*.glsl text eol=lf linguist-language=GLSL
+*.ass text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
