@@ -4,7 +4,7 @@
 
 为《宝石之国》OP 的 TSAR Remix 做的歌词 PV。**V3.3b 完整正片：`pv/v3.3b/鏡面の波 (TSAR Remix) - 折光体.mp4`**（1920 × 1080，30 fps，4:28.900，双声道）。天空圆盘两侧的宽柱随本曲起伏；人声段让位给放大的三轨歌词，第一段 Drop（**01:47–02:03**）和片尾宝石空环（**04:01**）重新展开。日文随唱变色并带短下划线，罗马音和中文只变色。见[正片时码、验片与复现](docs/V3.3b正片.md)。
 
-**下载：** [V3.3b Release（正片 MP4＋投稿封面 JPG）](https://github.com/SomeVincentZyuMaths/kyoumen-no-nami-tsar-remix-pv/releases/tag/v3.3b) · [纯中文 SRT](lyric/srt/518090801.zh-Hans.srt) · [日文＋罗马音 SRT](lyric/srt/518090801.ja-romaji.srt)。MP4 和封面作为 Release 附件备份，不写入 Git 历史。
+**下载：** [V3.4 Release（1080p60 正片、封面、字幕和歌词）](https://github.com/SomeVincentZyuMaths/kyoumen-no-nami-tsar-remix-pv/releases/tag/v3.4) · [旧版 V3.3b Release（1080p30）](https://github.com/SomeVincentZyuMaths/kyoumen-no-nami-tsar-remix-pv/releases/tag/v3.3b) · [纯中文 SRT](lyric/srt/518090801.zh-Hans.srt) · [日文＋罗马音 SRT](lyric/srt/518090801.ja-romaji.srt)。MP4 和封面只作为 Release 附件备份；歌词及生成脚本另有 Git 跟踪。
 
 <img src="https://github.com/SomeVincentZyuMaths/kyoumen-no-nami-tsar-remix-pv/releases/download/v3.3b/cover-v3.3b.jpg" width="720" alt="投稿封面：海面上的青色宝石，背后是两侧隆起的圆形声谱，左侧为《鏡面の波》曲名">
 
@@ -16,17 +16,15 @@
 2. **海上那圈光，是《宝石之国》OP 的鼓点｜鏡面の波（TSAR Remix）** — 从封面的波形切入。
 3. **【代码动画】用 8067 帧让宝石跟着鼓点跳舞｜宝石之国 OP《鏡面の波》TSAR Remix** — 突出自制画面，不把混音说成是本 PV 作者所作。
 
-**从这 10 个 B 站标签中选五个：**
+**换源时补标签（按推荐度排序）：** 已有 `音乐分享官`、`TSAR`、`FutureBass`、`电音`、`宝石之国`，下面十个不重复。只补一个选 **`鏡面の波`**：作品和混音风格都已标明，正好补上原曲名。想把五个空位用满，选前五。
 
-| 推荐优先选 | 另外五个备选 |
-| --- | --- |
-| 宝石之国 | 动漫音乐 |
-| 鏡面の波 | 动画OP |
-| YURiKA | 日语歌 |
-| 歌词PV | 电子音乐 |
-| 音乐可视化 | 罗马音 |
-
-以上十个都不重复投稿草稿中已有的 `音乐分享官`、`TSAR`、`FutureBass`。如果只加五个，直接用左列。
+| 排名 | 优先选 | 排名 | 备选 |
+| ---: | --- | ---: | --- |
+| 1 | 鏡面の波 | 6 | 动画OP |
+| 2 | 动漫音乐 | 7 | REMIX |
+| 3 | YURiKA | 8 | 日语歌 |
+| 4 | 歌词PV | 9 | 罗马音 |
+| 5 | 音乐可视化 | 10 | 中日字幕 |
 
 **可贴到简介：**《宝石之国》OP《鏡面の波》，原唱 YURiKA，原曲作词・作曲・编曲 照井順政，本版混音 TSAR。宝石、海面和圆周频谱都是为这支歌词 PV 用代码绘制的，没有剪用动画原片。01:47 的鼓点可以看天空，02:24 可以跟着日文和罗马音唱。
 
