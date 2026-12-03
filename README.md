@@ -110,7 +110,8 @@ uv run --no-project --python 3.12 scripts/逐字歌词bygpt/build.py --check
 uv run --no-project --python 3.12 scripts/export_srt.py
 uv run --no-project --python 3.12 scripts/export_srt.py --check
 
-# V3.4：24 秒 1080p60 样片（原曲 01:39–01:59、02:23–02:27）；光学校齐署名＋章节时间尺。
+# V3.4：24 秒 1080p60 样片（原曲 01:39–01:59、02:23–02:27）；署名对齐＋分镜时间尺。
+# 进度线上方：长竖杠＝切换色板，短竖杠＝同色切换宝石造型或阵列；含片头快切，不按章节均分。
 # 输出到 pv/v3.4/样片/；右下角始终显示原曲时间，不是样片的播放时间。
 uv run --no-project --python 3.12 scripts/render.py --edition v3.4 --previews --fps 60
 uv run --no-project --python 3.12 scripts/verify.py --edition v3.4 --previews --fps 60

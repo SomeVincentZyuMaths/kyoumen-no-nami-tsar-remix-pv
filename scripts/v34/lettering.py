@@ -2,12 +2,24 @@
 from functools import lru_cache
 from PIL import Image, ImageDraw
 from shared.optics import rgb, BRIGHT
-from shared.score import SHOTS, ease
+from shared.score import SHOTS, ease, shot_at
 from shared.type_atlas import tracked, font
-from v31.edit import LANDING, FPS
+from v31.edit import CUTS, SCENES, LANDING, FPS, cut_at
 from v33b.lettering import LettersV33b
 
-CHAPTER_STARTS = tuple(s.t for i,s in enumerate(SHOTS) if not i or s.chapter!=SHOTS[i-1].chapter)
+def visual_cuts():
+    # Opening frames quote later arrangements; their pose times are NOT edit times.
+    times=sorted({s.t for s in SHOTS}|{c.frame/FPS for c in CUTS}|{LANDING/FPS})
+    events=[]; prev=None
+    for t in times:
+        i=cut_at(t); s=shot_at(t) if i is None else SCENES[CUTS[i].scene]
+        state=(s.palette,s.scene)
+        if prev is not None and state!=prev:events.append((t,s.palette!=prev[0]))
+        prev=state
+    return tuple(events)
+
+VISUAL_CUTS=visual_cuts()
+RAIL=(99,1819,938)
 
 
 class LettersV34(LettersV33b):
@@ -31,7 +43,7 @@ class LettersV34(LettersV33b):
         return self.texture(mask)
 
     def footer(self,t,shot,total,sub,ink,a):
-        left,right,y=99,1819,938
+        left,right,y=RAIL
         light=BRIGHT[shot.palette]; accent=rgb('29666a' if light else 'e2c987')
         self.rule(left,971,42,1.5,ink,a);self.text('T S A R    /    Y U R i K A','caps',17,154,961,sub,1.3,a=a)
         a*=ease(LANDING/FPS,LANDING/FPS+.55,t)
@@ -39,8 +51,14 @@ class LettersV34(LettersV33b):
         span=right-left; played=span*max(0.,min(t/total,1.))
         self.rule(left,y,span,2,sub,a*.26)
         if played>0:self.rule(left,y,played,2,accent,a*.70)
-        for st in CHAPTER_STARTS:
-            self.rule(round(left+span*st/total),y-3,1.5,8,sub,a*.54)
+        # Stems grow upwards only; leave the rail and its moving tip unobstructed.
+        # A slim keyline survives light sea reflections. Keep the rapid opening cuts distinct.
+        tick=rgb('244c51' if light else 'dce9e7'); edge=rgb('e0ece7' if light else '182238')
+        for st,recolour in VISUAL_CUTS:
+            x=round(left+span*st/total); h=19 if recolour else 12
+            w=1 if st<LANDING/FPS else 3
+            if w>1:self.rule(x-2,y-h-2,5,h+1,edge,a*.36)
+            self.rule(x-w//2,y-h-1,w,h,tick,a*(.90 if recolour else .77))
         def clock(s):return f'{s//60:02d}:{s%60:02d}'
         stamp=clock(int(t))+' / '+clock(round(total))
         for i,ch in enumerate(stamp):
